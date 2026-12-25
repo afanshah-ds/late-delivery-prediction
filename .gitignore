@@ -226,3 +226,5 @@ __marimo__/
 *.json
 .env
 *.key
+supply_chain_sample.csv
+copy_from_hdfs.csv
