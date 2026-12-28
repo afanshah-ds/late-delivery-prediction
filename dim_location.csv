@@ -1,0 +1,342 @@
+location_id,order_region,order_city
+1,Western Europe,Dortmund
+2,South America,Buenos Aires
+3,Central America,Choluteca
+4,South America,Recife
+5,Central America,Panama City
+6,Western Europe,Kiel
+7,Northern Europe,Edinburgh
+8,Western Europe,Montauban
+9,Western Europe,Nantes
+10,Southeast Asia,Manila
+11,Southern Europe,Naples
+12,Southern Europe,Rome
+13,South America,Catia La Mar
+14,South America,Lima
+15,Southern Europe,Parma
+16,Western Europe,Arles
+17,Western Europe,Reims
+18,Central America,Estelí
+19,Caribbean,San Juan de la Maguana
+20,Central America,Managua
+21,South Asia,Bhiwandi
+22,Northern Europe,Estocolmo
+23,Western Europe,Velsen
+24,Western Europe,Schiltigheim
+25,Caribbean,Cienfuegos
+26,Central America,Mexico City
+27,Western Europe,Verdun
+28,Western Europe,Tarbes
+29,Caribbean,San Pedro de Macorís
+30,Caribbean,La Romana
+31,Western Europe,Berlín
+32,Southeast Asia,Da Nang
+33,Northern Europe,Luton
+34,Oceania,Toowoomba
+35,Southern Europe,Acireale
+36,Western Europe,The Hague
+37,Western Europe,Conflans-Sainte-Honorine
+38,Southeast Asia,Palembang
+39,Central America,San Cristóbal de Las Casas
+40,Central America,Toluca
+41,Caribbean,Santo Domingo
+42,Southern Europe,Ceuta
+43,Northern Europe,Bradford
+44,Central America,Villa Canales
+45,Southeast Asia,Yakarta
+46,South Asia,Brahmapur
+47,Central America,Escuintla
+48,Central America,Mixco
+49,Southern Europe,Florence
+50,Central America,San Pedro Sula
+51,South Asia,Faridabad
+52,Oceania,Gold Coast
+53,Central America,Tuxtla Gutiérrez
+54,Western Europe,Herne
+55,South America,Quito
+56,Western Europe,Erfurt
+57,Western Europe,Darmstadt
+58,Western Europe,Le Creusot
+59,Central America,Milpa Alta
+60,Northern Europe,West Bromwich
+61,Oceania,Townsville
+62,Southern Europe,Sant Boi de Llobregat
+63,Southern Europe,Milan
+64,Eastern Asia,Xinzhou
+65,Western Europe,Helmond
+66,Southern Europe,Palma de Mallorca
+67,Southern Europe,Zamora
+68,Northern Europe,Stoke-on-Trent
+69,South America,Santiago de Chile
+70,Western Europe,Massy
+71,Western Europe,Lille
+72,South America,Bahía Blanca
+73,Central America,Tegucigalpa
+74,Eastern Asia,Shimonoseki
+75,Central America,Culiacán
+76,Central America,La Chorrera
+77,Western Europe,Belfort
+78,South America,Caracas
+79,Western Europe,Paris
+80,South Asia,Gujranwala
+81,Central America,Tijuana
+82,Western Europe,Frankfurt
+83,Oceania,Mandurah
+84,South America,Guayaquil
+85,Central America,Puebla
+86,Southern Europe,Albacete
+87,South America,Manizales
+88,Southern Europe,Madrid
+89,Central America,San Miguelito
+90,Central America,Juárez
+91,Central America,Arraiján
+92,Central America,Morelia
+93,Western Europe,Chelles
+94,Southern Europe,Barcelona
+95,South America,Açu
+96,Central America,Coatzacoalcos
+97,Oceania,Newcastle
+98,South America,Los Ángeles
+99,Northern Europe,Norwich
+100,Central America,Monterrey
+101,Northern Europe,Gloucester
+102,Southeast Asia,Ipoh
+103,Western Europe,Cergy
+104,Oceania,Cairns
+105,Western Europe,Toulouse
+106,Western Europe,Wels
+107,Caribbean,Camagüey
+108,Northern Europe,Gothenburg
+109,Southern Europe,Monza
+110,Western Europe,Le Mans
+111,Western Europe,Brandenburgo
+112,Western Europe,Montreuil
+113,Western Europe,Nuremberg
+114,Western Europe,Rennes
+115,Central America,Heroica Zitácuaro
+116,Caribbean,Carrefour
+117,Western Europe,Hamm
+118,Central America,San Salvador
+119,Western Europe,Hamburgo
+120,Southeast Asia,Kuala Lumpur
+121,Central America,Tlalnepantla
+122,South America,Fernando de la Mora
+123,Central America,Ilopango
+124,Eastern Asia,Baotou
+125,Central America,General Escobedo
+126,Western Europe,Roubaix
+127,South America,Puerto Montt
+128,Central America,Cuscatancingo
+129,South America,Resende
+130,Central America,David
+131,Western Europe,Mulhouse
+132,Western Europe,Gronau
+133,Western Europe,Greifswald
+134,Eastern Asia,Nanning
+135,Oceania,Port Moresby
+136,Central America,Granada
+137,Southern Europe,Moncalieri
+138,Northern Europe,Bebington
+139,Central America,Villa Nueva
+140,Central America,El Progreso
+141,Central America,Chimaltenango
+142,Western Europe,Torcy
+143,Northern Europe,Coventry
+144,Central America,Chinandega
+145,Western Europe,Trier
+146,Southern Europe,Huelva
+147,Western Europe,Metz
+148,Western Europe,Viena
+149,Southeast Asia,Depok
+150,Western Europe,Le Bouscat
+151,South Asia,Kota
+152,Central America,Mejicanos
+153,South America,Limeira
+154,Northern Europe,Oxford
+155,Caribbean,Morón
+156,Southeast Asia,Bacoor
+157,Western Europe,Mougins
+158,South America,Ocaña
+159,Western Europe,Nice
+160,Southeast Asia,Pekanbaru
+161,Caribbean,Santiago de Cuba
+162,Eastern Asia,Zhenjiang
+163,Southeast Asia,Rangún
+164,Central America,Sahuayo de José María Morelos
+165,Western Europe,Six-Fours-les-Plages
+166,Northern Europe,Birmingham
+167,Northern Europe,Weston-super-Mare
+168,Northern Europe,Southport
+169,Oceania,Brisbane
+170,Western Europe,Pontault-Combault
+171,Western Europe,Avignon
+172,Western Europe,Gera
+173,Central America,Petapa
+174,South America,Sapucaia do Sul
+175,Central America,Apopa
+176,Northern Europe,Landskrona
+177,Western Europe,Amsterdam
+178,South America,Limoeiro do Norte
+179,South Asia,Solapur
+180,Western Europe,Villefontaine
+181,Western Europe,Noisy-le-Sec
+182,South Asia,Agra
+183,South Asia,Jabalpur
+184,Oceania,Bendigo
+185,Southeast Asia,Jambi
+186,South Asia,Kanpur
+187,Central America,San Martín
+188,Southeast Asia,Medan
+189,Northern Europe,York
+190,South Asia,Bikaner
+191,Eastern Asia,Bijie
+192,Southern Europe,Brescia
+193,Southeast Asia,Semarang
+194,Western Europe,Graz
+195,Western Europe,Boulogne-Billancourt
+196,South America,Barreiras
+197,Central America,León
+198,Western Europe,Solingen
+199,South America,Indaial
+200,Western Europe,Martigues
+201,Eastern Asia,Jinjiang
+202,Oceania,Bundaberg
+203,Oceania,Canberra
+204,Central America,Chinautla
+205,Western Europe,Lyon
+206,South Asia,Daca
+207,Central America,Zapopan
+208,South Asia,Pune
+209,Western Europe,Munich
+210,Eastern Asia,Huaiyin
+211,Southern Europe,Rubí
+212,Oceania,Sydney
+213,Caribbean,San Fernando
+214,Western Europe,Bayonne
+215,South America,Esquina
+216,Central America,Los Mochis
+217,Northern Europe,Copenhagen
+218,Eastern Asia,Harbin
+219,South Asia,Lucknow
+220,Southeast Asia,Singapur
+221,South America,Americana
+222,Western Europe,Mainz
+223,Northern Europe,Manchester
+224,Western Europe,Neuilly-sur-Seine
+225,South America,Mar del Plata
+226,Northern Europe,London
+227,Western Europe,Chilly-Mazarin
+228,Western Europe,Nieuwegein
+229,Western Europe,Bordeaux
+230,Northern Europe,Cheltenham
+231,Central America,Amatitlán
+232,Caribbean,Bridgetown
+233,Southern Europe,Pozzuoli
+234,Western Europe,Augsburg
+235,Western Europe,Tours
+236,Central America,Guadalajara
+237,Caribbean,Holguín
+238,South America,Fortaleza
+239,Western Europe,Evry
+240,Eastern Asia,Ibaraki
+241,Southeast Asia,Ho Chi Minh City
+242,Southern Europe,Marano di Napoli
+243,Southeast Asia,Bangkok
+244,Southern Europe,Amadora
+245,Eastern Asia,Jieyang
+246,Western Europe,Offenburg
+247,South America,Maracaibo
+248,Eastern Asia,Handan
+249,South America,Caucaia
+250,Northern Europe,Plymouth
+251,Western Europe,Dinslaken
+252,Southern Europe,Irun
+253,Western Europe,Stuttgart
+254,South America,Quixadá
+255,South America,Presidente Dutra
+256,Southeast Asia,Bekasi
+257,Northern Europe,Burnley
+258,South America,Bogotá
+259,South America,Pitalito
+260,Central America,La Ceiba
+261,Eastern Asia,Bucheon
+262,Central America,Tlaquepaque
+263,Western Europe,Lunel
+264,Central America,Antiguo Cuscatlán
+265,Southeast Asia,Kuching
+266,Western Europe,Guyancourt
+267,Southern Europe,Las Rozas de Madrid
+268,Western Europe,Aulnay-sous-Bois
+269,Central America,Valles
+270,Northern Europe,Leeds
+271,Northern Europe,Nacka
+272,South Asia,Dhule
+273,Northern Europe,Espoo
+274,Western Europe,Basel
+275,Western Europe,Dormagen
+276,Southeast Asia,Bogor
+277,Northern Europe,Reading
+278,South Asia,Ichalkaranji
+279,Eastern Asia,Ningbo
+280,Western Europe,Toulon
+281,Southern Europe,Brindisi
+282,Western Europe,Dorsten
+283,Eastern Asia,Seúl
+284,Northern Europe,Swindon
+285,South America,Sucre
+286,Eastern Asia,Goyang
+287,Central America,Huehuetenango
+288,Central America,Cuernavaca
+289,Western Europe,Epinal
+290,Southern Europe,Tarragona
+291,Western Europe,Bruges
+292,Western Europe,Gelsenkirchen
+293,South Asia,Surat
+294,Oceania,Geelong
+295,Western Europe,Hanover
+296,Western Europe,Narbonne
+297,Caribbean,San Francisco de Macorís
+298,Northern Europe,Hartlepool
+299,Western Europe,Pierrefitte-sur-Seine
+300,South America,Mendoza
+301,Western Europe,Argenteuil
+302,Western Europe,Ludwigshafen am Rhein
+303,South America,Águas Lindas de Goiás
+304,Southern Europe,Seville
+305,Western Europe,Hagen
+306,South America,Arapiraca
+307,Central America,Progreso
+308,South America,Quilmes
+309,Western Europe,Limoges
+310,South Asia,Kathmandu
+311,Western Europe,Valence
+312,Eastern Asia,Ninghai
+313,Southeast Asia,Kota Kinabalu
+314,Southern Europe,Elx
+315,Western Europe,Perpignan
+316,Western Europe,Jena
+317,Southern Europe,Bergamo
+318,South Asia,Khulna
+319,Eastern Asia,Hailin
+320,Northern Europe,Bognor Regis
+321,South America,São Paulo
+322,Oceania,Perth
+323,Western Europe,Sartrouville
+324,Western Europe,Rillieux-la-Pape
+325,Western Europe,Villemomble
+326,South America,Ribeirão Preto
+327,South America,Santa Cruz do Sul
+328,Western Europe,Celle
+329,Caribbean,Consolación del Sur
+330,Western Europe,Cologne
+331,South America,Caçador
+332,Western Europe,Eindhoven
+333,Western Europe,Castrop-Rauxel
+334,Central America,Azcapotzalco
+335,Western Europe,Paderborn
+336,Oceania,Launceston
+337,Central America,Mexicali
+338,Northern Europe,Bournemouth
+339,South America,Ibagué
+340,Eastern Asia,Shouguang
+341,South America,Grajaú
