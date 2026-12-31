@@ -1,0 +1,94 @@
+[
+  {
+    "order_region":"East of USA",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Caribbean",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"West of USA ",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Western Europe",
+    "region_sla_tier":"TIER_1"
+  },
+  {
+    "order_region":"South of  USA ",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Eastern Asia",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"South Asia",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Central America",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Southern Europe",
+    "region_sla_tier":"TIER_1"
+  },
+  {
+    "order_region":"Southeast Asia",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"West Africa",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"South America",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Eastern Europe",
+    "region_sla_tier":"TIER_1"
+  },
+  {
+    "order_region":"Oceania",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Central Africa",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"US Center ",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Northern Europe",
+    "region_sla_tier":"TIER_1"
+  },
+  {
+    "order_region":"West Asia",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"East Africa",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Southern Africa",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"North Africa",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Central Asia",
+    "region_sla_tier":"TIER_2"
+  },
+  {
+    "order_region":"Canada",
+    "region_sla_tier":"TIER_2"
+  }
+]

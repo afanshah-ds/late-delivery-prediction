@@ -1,0 +1,3340 @@
+location_id,order_region,order_city
+1,East of USA,New York City
+2,Caribbean,Sancti Spíritus
+3,West of USA ,Los Angeles
+4,Western Europe,Leipzig
+5,South of  USA ,Jacksonville
+6,Western Europe,Viena
+7,Western Europe,Reims
+8,West of USA ,Salem
+9,West of USA ,Apple Valley
+10,Eastern Asia,Goyang
+11,South Asia,Ranchi
+12,Central America,Managua
+13,Southern Europe,Madrid
+14,Caribbean,Santo Domingo
+15,Western Europe,Bremen
+16,Southeast Asia,Manila
+17,West of USA ,Seattle
+18,West Africa,Maiduguri
+19,South America,Vassouras
+20,Southeast Asia,Palembang
+21,Eastern Europe,Ufa
+22,West Africa,Maradi
+23,Southern Europe,Zagreb
+24,Southern Europe,Carrara
+25,South America,Bogotá
+26,Southern Europe,Lisbon
+27,Southern Europe,Vlore
+28,Oceania,Rockhampton
+29,Central Africa,Kinshasa
+30,Southeast Asia,Bacoor
+31,South of  USA ,Monroe
+32,Eastern Europe,Budapest
+33,Central America,Santa Ana
+34,Eastern Asia,Xining
+35,East of USA,Newark
+36,US Center ,Houston
+37,Northern Europe,Coventry
+38,Western Europe,Dortmund
+39,West Asia,Bursa
+40,Western Europe,Munich
+41,Western Europe,Lucerna
+42,Western Europe,Tours
+43,Southern Europe,Porto
+44,Western Europe,Torcy
+45,Central America,Zacatecas
+46,South America,São Paulo
+47,West Africa,Kano
+48,Southern Europe,Palermo
+49,Western Europe,The Hague
+50,East Africa,Mombasa
+51,Southeast Asia,Malang
+52,South Asia,Chittagong
+53,Northern Europe,Hartlepool
+54,Central America,San Andrés Tuxtla
+55,South Asia,Daca
+56,US Center ,Irving
+57,Northern Europe,Washington
+58,Central America,Puebla
+59,South America,Lima
+60,Western Europe,Cologne
+61,Central America,Poza Rica de Hidalgo
+62,South America,Caucaia
+63,South America,Puno
+64,West Asia,Jerusalén
+65,Central America,Culiacán
+66,South Asia,Ratlam
+67,Central America,Chihuahua
+68,South America,Paracatu
+69,West Africa,Calabar
+70,Eastern Asia,Shanghái
+71,Central America,Escuintla
+72,South Asia,Quchan
+73,Western Europe,Colmar
+74,Southeast Asia,Probolinggo
+75,Southern Africa,Vryburg
+76,Central America,Campeche
+77,South America,Blumenau
+78,Southern Europe,Valencia
+79,West Asia,Riyadh
+80,Northern Europe,Leeds
+81,Oceania,Perth
+82,Eastern Asia,Qingdao
+83,Southeast Asia,Bangkok
+84,Eastern Asia,Chongqing
+85,South of  USA ,Tampa
+86,Central America,Amatitlán
+87,Western Europe,Saumur
+88,Northern Europe,Dublín
+89,Western Europe,Le Pontet
+90,Caribbean,Bayamo
+91,Central America,Ilopango
+92,Western Europe,Ludwigshafen am Rhein
+93,Central America,León
+94,South of  USA ,Harrisonburg
+95,Southeast Asia,Cirebon
+96,US Center ,Fort Worth
+97,Central America,San Miguelito
+98,Northern Europe,Mansfield
+99,Southern Africa,Cape Town
+100,Caribbean,La Romana
+101,Western Europe,Darmstadt
+102,Central America,Irapuato
+103,South Asia,Kerman
+104,Oceania,Canberra
+105,Western Europe,Paris
+106,Western Europe,Duisburg
+107,South America,Resistencia
+108,South Asia,Bhiwandi
+109,South America,Caxias do Sul
+110,West of USA ,Aurora
+111,Oceania,Wellington
+112,Western Europe,Villejuif
+113,West Asia,Karbala
+114,Eastern Asia,Shenzhen
+115,Oceania,Hobart
+116,Western Europe,Kiel
+117,East of USA,Perth Amboy
+118,Oceania,Sydney
+119,Oceania,Hamilton
+120,Northern Europe,Margate
+121,US Center ,Minneapolis
+122,Caribbean,Chaguanas
+123,Central Africa,Luanda
+124,East of USA,Philadelphia
+125,Southeast Asia,Yakarta
+126,Caribbean,San José de las Lajas
+127,South America,Cumaná
+128,Central America,Colima
+129,East of USA,Mentor
+130,Central America,Granada
+131,West Africa,Lagos
+132,Western Europe,Breda
+133,Central America,Guadalajara
+134,Southern Europe,Toledo
+135,South Asia,Pune
+136,Central America,San Salvador
+137,Western Europe,Potsdam
+138,South of  USA ,Roswell
+139,South Asia,Zabol
+140,Western Europe,Champigny-sur-Marne
+141,Central America,Atlixco
+142,Caribbean,Las Tunas
+143,Eastern Asia,Jiutai
+144,Northern Europe,Sunderland
+145,South Asia,Mangalore
+146,Caribbean,Camagüey
+147,West Asia,Arbil
+148,South of  USA ,Fayetteville
+149,Southeast Asia,Bacolod City
+150,North Africa,Sale
+151,Central America,Soyapango
+152,Southeast Asia,Nom Pen
+153,Central America,Panama City
+154,North Africa,Fes
+155,Western Europe,Nuremberg
+156,Western Europe,Savigny-le-Temple
+157,Western Europe,Laval
+158,Caribbean,San Francisco de Macorís
+159,South America,Buenos Aires
+160,Western Europe,Emden
+161,Southeast Asia,Tasikmalaya
+162,Oceania,Newcastle
+163,Central America,Saltillo
+164,South America,Niterói
+165,Central America,Tlalpan
+166,Western Europe,Courbevoie
+167,Eastern Asia,Guangzhou
+168,South Asia,Visakhapatnam
+169,Southeast Asia,Surabaya
+170,US Center ,Greenwood
+171,Western Europe,Berne
+172,Central America,Mejicanos
+173,South America,Limeira
+174,Eastern Asia,Dongguan
+175,West of USA ,San Francisco
+176,Western Europe,Neuilly-sur-Seine
+177,Caribbean,Pinar del Río
+178,South America,Macapá
+179,Southern Europe,Coimbra
+180,Eastern Europe,Zhlobin
+181,Central America,Mixco
+182,US Center ,Skokie
+183,Southern Europe,Barcelona
+184,Central America,Morelia
+185,Western Europe,Hayange
+186,US Center ,Superior
+187,Central America,Reynosa
+188,Western Europe,Neunkirchen
+189,Western Europe,Jena
+190,Western Europe,Hamburgo
+191,South Asia,Kathmandu
+192,US Center ,Dallas
+193,Western Europe,Le Havre
+194,Northern Europe,Bolton
+195,Central America,Estelí
+196,US Center ,Chicago
+197,Central America,Mérida
+198,Western Europe,Dijon
+199,US Center ,Austin
+200,Western Europe,Viroflay
+201,Central America,Mexico City
+202,West of USA ,Riverside
+203,Eastern Asia,Nantong
+204,Western Europe,Hildesheim
+205,North Africa,Beni Suef
+206,Central America,Monterrey
+207,Western Europe,Hagen
+208,Central America,Hermosillo
+209,Central America,La Paz
+210,Eastern Asia,Yichun
+211,Central Asia,Jizzakh
+212,South of  USA ,Hialeah
+213,Western Europe,Levallois-Perret
+214,Western Europe,Amsterdam
+215,Caribbean,San Juan de la Maguana
+216,Central America,Tegucigalpa
+217,Southeast Asia,Jayapura
+218,Western Europe,La Baule-Escoublac
+219,Southeast Asia,Tegal
+220,Southern Europe,Huelva
+221,Southeast Asia,Ho Chi Minh City
+222,Western Europe,Montrouge
+223,Northern Europe,Landskrona
+224,West Africa,Abidjan
+225,Eastern Asia,Taiyuan
+226,Southeast Asia,Bogor
+227,Canada,Saskatoon
+228,East of USA,Cleveland
+229,Northern Europe,Lowestoft
+230,Eastern Asia,Shenyang
+231,Western Europe,Berlín
+232,South of  USA ,Hattiesburg
+233,Eastern Europe,Pila
+234,Western Europe,Remscheid
+235,Northern Europe,West Bromwich
+236,Canada,Calgary
+237,Oceania,Christchurch
+238,South America,Viña del Mar
+239,East Africa,Antsiranana
+240,Southern Europe,Viterbo
+241,Southern Africa,Johannesburg
+242,Western Europe,Maisons-Laffitte
+243,Western Europe,Ploemeur
+244,East Africa,Bulawayo
+245,Southeast Asia,Kendari
+246,South America,Toledo
+247,Eastern Asia,Tokio
+248,South America,Barquisimeto
+249,West of USA ,Great Falls
+250,West of USA ,San Diego
+251,Western Europe,Villeurbanne
+252,Western Europe,Nice
+253,Southeast Asia,Kuala Lumpur
+254,Central America,Salamanca
+255,Western Europe,Montmorency
+256,Western Europe,Oberhausen
+257,Western Europe,Mainz
+258,West of USA ,Fresno
+259,Southern Europe,Ravenna
+260,West Asia,Kars
+261,Oceania,Geelong
+262,Canada,North York
+263,Central America,La Ceiba
+264,Western Europe,Saint-Michel-sur-Orge
+265,Western Europe,Boulogne-Billancourt
+266,Eastern Asia,Xianning
+267,Western Europe,Velsen
+268,Central Africa,Bandundu
+269,West Africa,Owerri
+270,Southeast Asia,Singapur
+271,South of  USA ,Deltona
+272,Western Europe,Denain
+273,Southern Europe,Vila Nova de Gaia
+274,Southeast Asia,Depok
+275,Eastern Europe,Iasi
+276,Southern Europe,Cesena
+277,East of USA,Lawrence
+278,Central America,Matagalpa
+279,Central America,David
+280,Canada,Montréal
+281,Southern Europe,Parma
+282,Central America,Metepec
+283,Eastern Europe,Dnipropetrovsk
+284,South Asia,Aligarh
+285,Western Europe,Bamberg
+286,Eastern Asia,Yancheng
+287,Oceania,Brisbane
+288,Southern Africa,Port Elizabeth
+289,Oceania,Gawler
+290,Western Europe,Bonn
+291,South America,Duque de Caxias
+292,Central America,Apopa
+293,Southern Europe,Ceuta
+294,South Asia,Shiraz
+295,Western Europe,Pontault-Combault
+296,Southern Europe,Marano di Napoli
+297,South Asia,Hyderabad
+298,South America,Sucre
+299,Eastern Europe,Vorónezh
+300,Caribbean,La Vega
+301,Central Africa,Kananga
+302,West of USA ,Burbank
+303,Central Asia,Andijon
+304,Eastern Europe,Balmazujvaros
+305,South America,Barranquilla
+306,Southern Europe,Granada
+307,Oceania,Manukau City
+308,Southern Europe,Las Rozas de Madrid
+309,South Asia,Borujerd
+310,Western Europe,Puteaux
+311,Central America,Tlalnepantla
+312,Central America,Petapa
+313,South America,Maracaibo
+314,Southern Europe,Novara
+315,Oceania,Wollongong
+316,Western Europe,Sarreguemines
+317,Western Europe,Melun
+318,South America,Sorriso
+319,South Asia,Vadodara
+320,Western Europe,Boulogne-sur-Mer
+321,West Asia,Ankara
+322,Southern Europe,Molina de Segura
+323,Central Asia,Astaná
+324,West Asia,Diyarbakir
+325,Oceania,Port Moresby
+326,Southeast Asia,Surakarta
+327,South America,Presidente Dutra
+328,Central Africa,Edea
+329,Western Europe,Castres
+330,Southeast Asia,Nha Trang
+331,East of USA,Washington
+332,South Asia,Bareilly
+333,Northern Europe,Helsinki
+334,South Asia,Agra
+335,South Asia,Bahawalpur
+336,West of USA ,Costa Mesa
+337,South Asia,Multan
+338,Central America,Chinandega
+339,South America,Manizales
+340,South Asia,Kabul
+341,Southeast Asia,Pasig
+342,US Center ,Milwaukee
+343,Western Europe,La Teste-de-Buch
+344,Western Europe,Sindelfingen
+345,Western Europe,Aulnay-sous-Bois
+346,East of USA,Utica
+347,Western Europe,Frankfurt
+348,Eastern Asia,Daqing
+349,Eastern Asia,Sakai
+350,Western Europe,Lyon
+351,Caribbean,Matanzas
+352,Western Europe,Limoges
+353,Southern Europe,San Sebastian
+354,Southern Europe,Milan
+355,South America,Nova Serrana
+356,Southern Europe,Lecce
+357,Western Europe,Dordrecht
+358,US Center ,Indianapolis
+359,Western Europe,Rotterdam
+360,Central America,Arraiján
+361,Southern Europe,Shkoder
+362,Western Europe,Offenburg
+363,South Asia,Bangalore
+364,North Africa,Casablanca
+365,Northern Europe,Huyton
+366,Northern Europe,Northwich
+367,Western Europe,Maubeuge
+368,Central America,Tuxtla Gutiérrez
+369,Western Europe,Montesson
+370,East of USA,Cranston
+371,South America,Rio Branco
+372,Central America,Tipitapa
+373,Oceania,Dubbo
+374,South America,Bucaramanga
+375,Caribbean,Santiago de Cuba
+376,Southeast Asia,Bandung
+377,West of USA ,Albuquerque
+378,Southern Europe,El Prat de Llobregat
+379,West Asia,Alanya
+380,Central America,Choluteca
+381,South America,Canoas
+382,East of USA,Plainfield
+383,South of  USA ,Greenville
+384,Western Europe,Gennevilliers
+385,Oceania,Gladstone
+386,Caribbean,San Pedro de Macorís
+387,South America,Registro
+388,South America,Paulista
+389,Central Africa,Huambo
+390,West of USA ,Louisville
+391,South Asia,Peshawar
+392,Western Europe,Essen
+393,Southern Europe,Pomezia
+394,South America,Betim
+395,Central America,Quetzaltenango
+396,Northern Europe,Birmingham
+397,East Africa,Jinja
+398,South America,Aracaju
+399,West Asia,Jeddah
+400,Southern Europe,Venice
+401,West Africa,Dakar
+402,South America,Guarulhos
+403,Western Europe,Toulouse
+404,South America,Calabozo
+405,Southern Europe,Amadora
+406,Western Europe,Grenoble
+407,Western Europe,Carcassonne
+408,Northern Europe,Copenhagen
+409,Oceania,Geraldton
+410,Central America,San Pedro Sula
+411,West Africa,Ibadan
+412,Western Europe,Lippstadt
+413,South America,Yaritagua
+414,Central America,San Francisco del Rincón
+415,Southern Europe,Savona
+416,East Africa,Mwanza
+417,East Africa,Dar es Salaam
+418,Central America,Cuernavaca
+419,Southeast Asia,Yogyakarta
+420,West Asia,Bagdad
+421,Central America,Apodaca
+422,Oceania,Adelaide
+423,South America,Santa Rosa
+424,Northern Europe,London
+425,Oceania,Bunbury
+426,North Africa,Cairo
+427,Eastern Europe,Ústí nad Labem
+428,Southern Europe,Rubí
+429,Northern Europe,Estocolmo
+430,Southern Europe,Genoa
+431,Eastern Asia,Suzhou
+432,Northern Europe,Brighton
+433,US Center ,Aurora
+434,US Center ,Detroit
+435,Central America,Villa Nueva
+436,Central America,Miguel Hidalgo
+437,Southern Europe,Gela
+438,East Africa,Nairobi
+439,South Asia,Akola
+440,Western Europe,Chelles
+441,Caribbean,Carrefour
+442,Western Europe,Dresden
+443,Central America,Nuevo Laredo
+444,Western Europe,Versailles
+445,Western Europe,Ulm
+446,Oceania,Albany
+447,Western Europe,Celle
+448,Western Europe,Martigues
+449,Oceania,Cairns
+450,South America,Santos
+451,South America,Ayacucho
+452,South Asia,Jabalpur
+453,Central America,Río Bravo
+454,Southern Europe,Velletri
+455,Oceania,Ballarat
+456,Southern Europe,Cuneo
+457,South America,Medellín
+458,Northern Europe,Basingstoke
+459,South Asia,Khulna
+460,Western Europe,Livry-Gargan
+461,Western Europe,Cognac
+462,Eastern Asia,Heyuan
+463,Western Europe,Wuppertal
+464,South America,La Paz
+465,Oceania,Coffs Harbour
+466,Eastern Asia,Yunyang
+467,Northern Europe,Nottingham
+468,Central America,Tehuacán
+469,East Africa,Igurusi
+470,US Center ,Jackson
+471,Oceania,Griffith
+472,Eastern Europe,Katowice
+473,Western Europe,Strasbourg
+474,South Asia,Kanpur
+475,South Asia,Mashhad
+476,West of USA ,Anaheim
+477,South of  USA ,Asheville
+478,Eastern Asia,Fengcheng
+479,Eastern Europe,Angarsk
+480,Central America,Querétaro
+481,Caribbean,Contramaestre
+482,South America,Caracas
+483,South America,Cúcuta
+484,Central America,Tijuana
+485,Western Europe,Conflans-Sainte-Honorine
+486,Southern Africa,Durban
+487,Western Europe,Hasselt
+488,Central America,Zapopan
+489,North Africa,Menia
+490,Central America,Mexicali
+491,East of USA,Morristown
+492,South America,Santa Marta
+493,Western Europe,Montpellier
+494,South Asia,Lahore
+495,Northern Europe,Aberdeen
+496,Eastern Europe,Donets'k
+497,South Asia,Rasht
+498,Northern Europe,Edinburgh
+499,Central America,Cuscatancingo
+500,Western Europe,Offenbach
+501,East Africa,Kampala
+502,Caribbean,Cienfuegos
+503,Central America,Zihuatanejo
+504,South of  USA ,Columbus
+505,Northern Europe,Stockton-on-Tees
+506,Northern Europe,Espoo
+507,Southern Europe,Rome
+508,Eastern Asia,Busan
+509,South America,Neiva
+510,US Center ,Oswego
+511,South Asia,Delhi
+512,US Center ,Arlington
+513,Eastern Asia,Shantou
+514,Eastern Asia,Xiangtan
+515,West Asia,Estambul
+516,Oceania,Gold Coast
+517,Central America,San Martín
+518,South America,Puente Alto
+519,Eastern Asia,Xuzhou
+520,Northern Europe,Hinckley
+521,US Center ,Cedar Rapids
+522,South America,Dos Quebradas
+523,Western Europe,Marseille
+524,West Asia,Tabuk
+525,Southern Europe,Prato
+526,Northern Europe,Sheffield
+527,East Africa,Kismaayo
+528,West Africa,Gagnoa
+529,Western Europe,Les Lilas
+530,Central Asia,Namangán
+531,Western Europe,Karlsruhe
+532,North Africa,Algiers
+533,South America,Ponte Nova
+534,South America,Bayeux
+535,North Africa,Meknes
+536,Central America,El Progreso
+537,Northern Europe,Cork
+538,Western Europe,Sceaux
+539,South of  USA ,Columbia
+540,Eastern Europe,Ivanovo
+541,Western Europe,Vannes
+542,Central America,Cancún
+543,Central America,Coatzacoalcos
+544,Western Europe,Rambouillet
+545,Western Europe,Tourcoing
+546,Central America,Milpa Alta
+547,US Center ,Plano
+548,US Center ,Lakeville
+549,Northern Europe,Gateshead
+550,Eastern Europe,Lublin
+551,East of USA,Fairfield
+552,Eastern Asia,Wuhan
+553,Western Europe,Les Clayes-sous-Bois
+554,Southern Europe,Boscoreale
+555,Western Europe,Thiais
+556,Oceania,Auckland
+557,Southern Europe,Turin
+558,Eastern Asia,Luoyang
+559,Central Asia,Bishkek
+560,Western Europe,Friedberg
+561,Western Europe,Ennigerloh
+562,North Africa,Alexandria
+563,Southern Europe,Naples
+564,Western Europe,La Rochelle
+565,South America,Vespasiano
+566,Southern Europe,Ferrara
+567,US Center ,Des Moines
+568,South Asia,Brahmapur
+569,East Africa,Ndola
+570,Southern Europe,La Spezia
+571,East of USA,Columbus
+572,Southern Europe,Altamura
+573,Oceania,Toowoomba
+574,Western Europe,Rosenheim
+575,South Asia,Hubli
+576,Southern Europe,Castelldefels
+577,Southeast Asia,Medan
+578,Central America,Valles
+579,South Asia,Srinagar
+580,Northern Europe,Kingswood
+581,Eastern Europe,Buzau
+582,Northern Europe,Cardiff
+583,Central America,Chimaltenango
+584,Oceania,Mildura
+585,Eastern Asia,Mianyang
+586,South America,Curitiba
+587,South America,Barranca
+588,West Asia,Cubuk
+589,West of USA ,Denver
+590,West of USA ,Springfield
+591,Eastern Asia,Datong
+592,US Center ,Carrollton
+593,South of  USA ,Cary
+594,Western Europe,Amberes
+595,Oceania,Mount Isa
+596,Central America,San Ignacio
+597,South of  USA ,Homestead
+598,Western Europe,Montigny-le-Bretonneux
+599,Southeast Asia,Jambi
+600,South America,Guarapari
+601,Western Europe,Pforzheim
+602,Western Europe,Lormont
+603,East of USA,Springfield
+604,South America,Fortaleza
+605,Oceania,Melbourne
+606,Southern Europe,San Fernando
+607,Eastern Asia,Suwon
+608,Northern Europe,Southend-on-Sea
+609,South Asia,Gorakhpur
+610,Central America,Huehuetenango
+611,Western Europe,Trier
+612,Northern Europe,Stoke-on-Trent
+613,Western Europe,Saint-Ouen
+614,South America,Porlamar
+615,South America,Sorocaba
+616,Central America,Monclova
+617,Southeast Asia,Caloocan
+618,Western Europe,Munster
+619,South America,Goiânia
+620,Oceania,Lower Hutt
+621,US Center ,Omaha
+622,East Africa,Lusaka
+623,Central America,Frontera
+624,West Africa,Accra
+625,Eastern Asia,Harbin
+626,Eastern Asia,Daegu
+627,Southern Europe,Capannori
+628,West Asia,Sakaka
+629,Western Europe,Gummersbach
+630,US Center ,College Station
+631,Oceania,Caloundra
+632,Northern Europe,Ferndown
+633,West Asia,Izmir
+634,Southern Europe,Santander
+635,South America,José Bonifácio
+636,Western Europe,Meyzieu
+637,Eastern Asia,Jinan
+638,South of  USA ,Mobile
+639,Northern Europe,Kaunas
+640,South America,Jacobina
+641,Central America,Masaya
+642,Eastern Asia,Changchun
+643,East of USA,Long Beach
+644,Canada,Vaughan
+645,Western Europe,Troisdorf
+646,North Africa,Batna
+647,Oceania,Bendigo
+648,South of  USA ,Newport News
+649,South America,Jamundí
+650,South America,Santiago de Chile
+651,South America,Penedo
+652,Caribbean,Santa Cruz de Barahona
+653,South America,Novo Gama
+654,Eastern Europe,Galati
+655,South America,Quito
+656,Western Europe,Lille
+657,Western Europe,Roanne
+658,North Africa,Tetouan
+659,Central America,Juárez
+660,South Asia,Parbhani
+661,South of  USA ,Orlando
+662,Central America,San Luis Potosí
+663,Western Europe,Stuttgart
+664,South Asia,Indore
+665,East of USA,Baltimore
+666,Eastern Europe,Járkov
+667,South of  USA ,Charlotte
+668,South of  USA ,Suffolk
+669,West Asia,Doha
+670,Central America,Coyoacán
+671,Western Europe,Fontainebleau
+672,Western Europe,Alphen aan den Rijn
+673,South America,Coari
+674,Central America,Delgado
+675,South Asia,Islamabad
+676,South America,Arequipa
+677,West Asia,Beykoz
+678,South Asia,Shahriar
+679,East of USA,Manchester
+680,Eastern Asia,Huaiyin
+681,Southeast Asia,Semarang
+682,Southern Europe,Cagliari
+683,Northern Europe,Paisley
+684,South of  USA ,Chattanooga
+685,Western Europe,Bayeux
+686,Northern Europe,Plymouth
+687,South America,Palmares
+688,Eastern Europe,Zlatoust
+689,Western Europe,Leeuwarden
+690,US Center ,Green Bay
+691,Southeast Asia,Rangún
+692,Southern Europe,Rovigo
+693,Western Europe,Oosterhout
+694,North Africa,Kasala
+695,South America,Apucarana
+696,Southeast Asia,Makati
+697,North Africa,Berrechid
+698,Western Europe,Arras
+699,Eastern Asia,Fukui
+700,North Africa,Constantina
+701,South Asia,Jhansi
+702,Western Europe,Cormeilles-en-Parisis
+703,South of  USA ,Lakeland
+704,East of USA,Vineland
+705,Oceania,Napier
+706,US Center ,Lafayette
+707,Northern Europe,Worthing
+708,South Asia,Nasik
+709,Oceania,Devonport
+710,Northern Europe,Oxford
+711,Western Europe,Clermont-Ferrand
+712,West Asia,Wadi as Sir
+713,South America,Boa Esperança
+714,Central Africa,Kikwit
+715,Caribbean,Holguín
+716,South America,Santarém
+717,US Center ,Kenosha
+718,South America,Cuiabá
+719,West Asia,Mamak
+720,West of USA ,Mesa
+721,Central Africa,Bertoua
+722,Eastern Asia,Binzhou
+723,Eastern Asia,Shuangcheng
+724,West Africa,Lome
+725,South Asia,Guntur
+726,Southern Europe,Badajoz
+727,Central America,Santa Catarina
+728,South America,Porto Alegre
+729,Eastern Asia,Takamatsu
+730,Oceania,Mackay
+731,Canada,Edmonton
+732,South of  USA ,Jonesboro
+733,South Asia,Sylhet
+734,South America,Santa Cruz do Sul
+735,Southeast Asia,Sukabumi
+736,West of USA ,Provo
+737,Eastern Europe,Tychy
+738,Northern Europe,Farnborough
+739,US Center ,Kirkwood
+740,West Africa,Kaduna
+741,Eastern Asia,Mudanjiang
+742,Northern Europe,Barnsley
+743,East of USA,Cambridge
+744,Central America,Córdoba
+745,Northern Europe,Gothenburg
+746,Western Europe,Sittard
+747,Western Europe,Villingen-Schwenningen
+748,South America,Montería
+749,South America,Posadas
+750,East of USA,Wilmington
+751,South America,Antofagasta
+752,Western Europe,Palaiseau
+753,Eastern Europe,Lviv
+754,Southern Europe,Palma de Mallorca
+755,Central America,Gómez Palacio
+756,Eastern Europe,Lida
+757,North Africa,Mohammedia
+758,South Asia,Chennai
+759,Eastern Asia,Hamamatsu
+760,North Africa,Jartum
+761,US Center ,Evanston
+762,Southern Africa,Mabopane
+763,South America,Santa Cruz de la Sierra
+764,Western Europe,Saint-Jean-de-la-Ruelle
+765,US Center ,San Antonio
+766,North Africa,Laghouat
+767,Western Europe,Bordeaux
+768,West Asia,Uskudar
+769,South of  USA ,Atlanta
+770,Oceania,Burnie
+771,South America,Jaú
+772,Northern Europe,Tallinn
+773,Western Europe,Gladbeck
+774,South America,Ciénaga
+775,Central America,Tlaquepaque
+776,East Africa,Chitungwiza
+777,Western Europe,Bielefeld
+778,Western Europe,Arles
+779,Western Europe,Saint-Denis
+780,Northern Europe,Harrow
+781,Central America,Sonsonate
+782,Western Europe,Clichy
+783,North Africa,Orán
+784,South America,Puerto La Cruz
+785,South America,Mar del Plata
+786,Southern Europe,Oviedo
+787,Central America,Nicolás Romero
+788,Western Europe,Grevenbroich
+789,South America,Rosario
+790,Eastern Asia,Yueyang
+791,South of  USA ,Franklin
+792,Northern Europe,Stavanger
+793,South America,São Benedito
+794,North Africa,Marrakech
+795,West Asia,Tel Aviv
+796,Western Europe,Bruges
+797,Northern Europe,Preston
+798,Western Europe,Mannheim
+799,Western Europe,Talence
+800,Eastern Europe,Balti
+801,US Center ,Mansfield
+802,Southeast Asia,Sandakan
+803,South Asia,Bhilai
+804,Western Europe,Nantes
+805,Western Europe,La Celle-Saint-Cloud
+806,West Africa,Katsina
+807,Eastern Europe,Ramnicu Valcea
+808,Southeast Asia,Samarinda
+809,South America,Avellaneda
+810,Western Europe,Nieuwegein
+811,South America,Paço do Lumiar
+812,Southeast Asia,Shah Alam
+813,Western Europe,Minden
+814,North Africa,Sidi Qacem
+815,Central America,Torreón
+816,West of USA ,Huntington Beach
+817,Western Europe,Les Mureaux
+818,Eastern Europe,Chisináu
+819,West of USA ,Bakersfield
+820,West of USA ,Redding
+821,Caribbean,Santa Clara
+822,Eastern Asia,Nanchong
+823,Central America,Azcapotzalco
+824,South America,Surubim
+825,West Africa,Enugu
+826,West Asia,Bagcilar
+827,Eastern Asia,Zaoyang
+828,Southeast Asia,Pematangsiantar
+829,West of USA ,Mission Viejo
+830,Central America,Jiutepec
+831,South America,Villa Alemana
+832,Eastern Europe,Zhytómyr
+833,Northern Europe,Huddersfield
+834,Western Europe,Innsbruck
+835,Eastern Europe,Dniprodzerzhyns'k
+836,South America,Araranguá
+837,Oceania,New Plymouth
+838,East Africa,Antananarivo
+839,Southern Africa,Maseru
+840,Eastern Europe,Kaluga
+841,Northern Europe,Maidenhead
+842,South Asia,Sari
+843,North Africa,Rabat
+844,West of USA ,Fairfield
+845,Southern Europe,Bologna
+846,South America,Crato
+847,Southern Europe,Pesaro
+848,Oceania,Dunedin
+849,Central America,Obregón
+850,Western Europe,Malakoff
+851,Western Europe,Cavaillon
+852,North Africa,Fayún
+853,Southern Africa,Randfontein
+854,South America,Guayana
+855,Central America,San Pablo de las Salinas
+856,Caribbean,Palma Soriano
+857,East of USA,Paterson
+858,Western Europe,Issy-les-Moulineaux
+859,West Asia,Antalya
+860,Western Europe,Grigny
+861,South America,Lorena
+862,Oceania,Nowra
+863,South of  USA ,Springfield
+864,Southern Europe,Ercolano
+865,South of  USA ,Athens
+866,Southeast Asia,Hanoi
+867,Northern Europe,Waterlooville
+868,Southern Europe,Fuengirola
+869,South Asia,Satna
+870,Eastern Asia,Seúl
+871,Western Europe,Meudon
+872,Western Europe,Genk
+873,West Asia,Corlu
+874,Western Europe,Reutlingen
+875,Eastern Asia,Shangyu
+876,Northern Europe,Norwich
+877,Eastern Asia,Fukuyama
+878,Eastern Asia,Liaocheng
+879,South America,Altamira
+880,South America,Los Ángeles
+881,Southern Europe,Korce
+882,Oceania,Waitakere
+883,South Asia,Puducherry
+884,West of USA ,San Clemente
+885,South Asia,Guwahati
+886,South Asia,Cuttack
+887,Caribbean,Artemisa
+888,Oceania,Townsville
+889,Central Africa,Mbandaka
+890,South of  USA ,Jackson
+891,Western Europe,Bochum
+892,Eastern Asia,Guiping
+893,Caribbean,Manzanillo
+894,Western Europe,Groningen
+895,Southeast Asia,Marikina
+896,Central Africa,Ngaoundere
+897,Western Europe,Ivry-sur-Seine
+898,US Center ,Lansing
+899,Northern Europe,Panevezys
+900,US Center ,Wichita
+901,West Africa,Abeokuta
+902,West of USA ,Logan
+903,Southern Africa,Pretoria
+904,Central America,Soledad Díez Gutiérrez
+905,Southern Europe,Florence
+906,Northern Europe,Leicester
+907,South America,La Plata
+908,Western Europe,Salzburgo
+909,Oceania,Hastings
+910,North Africa,Béchar
+911,Western Europe,Colombes
+912,Eastern Asia,Chengdu
+913,North Africa,Messaad
+914,Southern Africa,Soweto
+915,Oceania,Papakura
+916,East of USA,Clinton
+917,West of USA ,Avondale
+918,Northern Europe,Carlisle
+919,South America,Cuenca
+920,South America,Açu
+921,South of  USA ,Southaven
+922,South America,Cochabamba
+923,Central America,Miramar
+924,South Asia,Mumbai
+925,West Asia,Nazilli
+926,West of USA ,Stockton
+927,Eastern Asia,Shouguang
+928,Central America,Valle Hermoso
+929,Western Europe,La Ciotat
+930,Eastern Asia,Guiyang
+931,Caribbean,Santiago de los Caballeros
+932,Eastern Asia,Asahikawa
+933,Northern Europe,Reading
+934,Eastern Asia,Pekín
+935,US Center ,El Paso
+936,East Africa,Harare
+937,Western Europe,Hamm
+938,North Africa,Khemisset
+939,South Asia,Jaipur
+940,Southern Europe,Catania
+941,US Center ,Huntsville
+942,North Africa,Guelma
+943,Western Europe,Six-Fours-les-Plages
+944,South America,Sabanalarga
+945,West of USA ,Chico
+946,Central America,Victoria
+947,Oceania,Mount Gambier
+948,Southern Europe,Tarragona
+949,South of  USA ,Alexandria
+950,West Africa,Niamey
+951,South of  USA ,Boynton Beach
+952,Western Europe,Gien
+953,Western Europe,Villach
+954,Eastern Europe,Timisoara
+955,South America,Pelotas
+956,US Center ,Trenton
+957,South of  USA ,Decatur
+958,South America,Limoeiro do Norte
+959,West Africa,Warri
+960,US Center ,Franklin
+961,West of USA ,San Luis Obispo
+962,South Asia,Asansol
+963,South America,São Leopoldo
+964,Central Africa,Likasi
+965,Eastern Asia,Huaibei
+966,Western Europe,Guyancourt
+967,North Africa,Tangier
+968,South of  USA ,Henderson
+969,Western Europe,Zaanstad
+970,Central America,Garza García
+971,Western Europe,Coulommiers
+972,US Center ,Tulsa
+973,Western Europe,Bar-le-Duc
+974,Western Europe,Herne
+975,Central Africa,Yaounde
+976,West of USA ,Camarillo
+977,South America,São Gonçalo
+978,Eastern Asia,Shizuishan
+979,South Asia,Tirupati
+980,South America,Indaial
+981,East Africa,Uvinza
+982,Northern Europe,Colchester
+983,West of USA ,San Jose
+984,Western Europe,Wiesbaden
+985,Oceania,Lismore
+986,Northern Europe,Warrington
+987,Eastern Asia,Laiyang
+988,US Center ,Grand Prairie
+989,Eastern Asia,Bucheon
+990,South Asia,Ulhasnagar
+991,Central America,Manzanillo
+992,South America,Vitória de Santo Antão
+993,West of USA ,Redmond
+994,Southern Europe,Messina
+995,South Asia,Tiruppur
+996,US Center ,Garland
+997,South America,Ocaña
+998,West Africa,Man
+999,Oceania,Sunbury
+1000,East of USA,Oceanside
+1001,Western Europe,Albi
+1002,Central America,San Luis Río Colorado
+1003,Western Europe,Dinslaken
+1004,Western Europe,Charleroi
+1005,South Asia,Korba
+1006,Central America,Tecomán
+1007,West Asia,Mosul
+1008,Western Europe,Villefontaine
+1009,Northern Europe,Turku
+1010,Caribbean,Bridgetown
+1011,Eastern Europe,Salavat
+1012,Eastern Asia,Shashi
+1013,East of USA,Lakewood
+1014,West of USA ,Salt Lake City
+1015,Western Europe,Tremblay-en-France
+1016,West Asia,Corum
+1017,South Asia,Anantapur
+1018,Northern Europe,Wallasey
+1019,North Africa,Bur Sudan
+1020,South America,Neuquén
+1021,Caribbean,Guantánamo
+1022,West Africa,Aba
+1023,Oceania,Timaru
+1024,Oceania,Tamworth
+1025,Southern Africa,Giyani
+1026,South America,Itu
+1027,Western Europe,Rouen
+1028,US Center ,Westland
+1029,Caribbean,Consolación del Sur
+1030,West of USA ,Las Cruces
+1031,West Asia,Al Mubarraz
+1032,West Asia,Taizz
+1033,Southern Africa,Roodepoort
+1034,Western Europe,Ghent
+1035,Western Europe,Bry-sur-Marne
+1036,Southern Europe,Seville
+1037,Southern Europe,Trani
+1038,West of USA ,Des Moines
+1039,West Asia,Basra
+1040,Western Europe,Cuxhaven
+1041,Western Europe,Grasse
+1042,South Asia,Solapur
+1043,Western Europe,Le Bouscat
+1044,Central America,Piedras Negras
+1045,East Africa,Hargeysa
+1046,West Asia,Gaziantep
+1047,Western Europe,Cergy
+1048,Southern Europe,Estepona
+1049,South America,Concepción del Uruguay
+1050,Western Europe,Wetzlar
+1051,Northern Europe,Bournemouth
+1052,South America,Ji-Paraná
+1053,South America,Conselheiro Lafaiete
+1054,Central Africa,Libreville
+1055,Eastern Asia,Xinyi
+1056,South America,Brasília
+1057,South Asia,Javanrud
+1058,Northern Europe,Dudley
+1059,South America,Cabo de Santo Agostinho
+1060,South America,São Miguel dos Campos
+1061,South Asia,Durgapur
+1062,West of USA ,Salinas
+1063,Western Europe,Oyonnax
+1064,Southern Europe,Alicante
+1065,South Asia,Thane
+1066,Eastern Asia,Taipei
+1067,Western Europe,Argenteuil
+1068,Oceania,Nelson
+1069,Western Europe,Schiltigheim
+1070,Southern Europe,Orihuela
+1071,Western Europe,Oldenburg
+1072,South America,San Juan
+1073,Western Europe,Villiers-le-Bel
+1074,US Center ,Madison
+1075,West of USA ,West Jordan
+1076,South of  USA ,Memphis
+1077,South of  USA ,Saint Petersburg
+1078,Eastern Asia,Koshigaya
+1079,Southern Africa,Bloemfontein
+1080,Northern Europe,Ipswich
+1081,Southern Europe,Tivoli
+1082,Northern Europe,Wolverhampton
+1083,South Asia,Surat
+1084,Southern Europe,Trento
+1085,South of  USA ,Líbano
+1086,Southern Europe,Parla
+1087,Western Europe,Beauvais
+1088,Western Europe,Rennes
+1089,South America,San Justo
+1090,Western Europe,Gera
+1091,South America,Paraná
+1092,South Asia,Kermanshah
+1093,West Asia,Tiflis
+1094,South America,Cassilândia
+1095,East of USA,Niagara Falls
+1096,West Africa,Owo
+1097,North Africa,Túnez
+1098,Western Europe,Apeldoorn
+1099,South America,Araguaína
+1100,Eastern Asia,Kowloon
+1101,Southern Europe,Battipaglia
+1102,Central Africa,Kalemie
+1103,South Asia,Bellary
+1104,South America,Soacha
+1105,North Africa,Saida
+1106,Western Europe,Castelnau-le-Lez
+1107,Northern Europe,Chester
+1108,US Center ,West Allis
+1109,US Center ,Portage
+1110,Southeast Asia,Ipoh
+1111,Western Europe,Belfort
+1112,Southeast Asia,Tawau
+1113,Western Europe,Saint-Avold
+1114,North Africa,Dar Chioukh
+1115,West Asia,Ramat Gan
+1116,North Africa,Annaba
+1117,Western Europe,Corbeil-Essonnes
+1118,Central Africa,Kolwezi
+1119,Central America,Durango
+1120,East Africa,Morogoro
+1121,Eastern Asia,Shimonoseki
+1122,South America,Pitalito
+1123,West of USA ,Edmonds
+1124,Western Europe,Halle
+1125,Western Europe,Augsburg
+1126,Southern Europe,Dos Hermanas
+1127,Southeast Asia,Denpasar
+1128,Western Europe,Emmen
+1129,Western Europe,Givors
+1130,Northern Europe,Basildon
+1131,West Africa,Zwedru
+1132,Eastern Asia,Xinzhou
+1133,Western Europe,Firminy
+1134,East of USA,Reading
+1135,South America,Abreu e Lima
+1136,South America,Salvador
+1137,Northern Europe,Tallaght
+1138,US Center ,Pasadena
+1139,West Africa,Kumasi
+1140,South America,Valparaíso de Goiás
+1141,US Center ,Orland Park
+1142,Central America,Guzmán
+1143,Western Europe,Flensburg
+1144,Oceania,Invercargill
+1145,Western Europe,Hanover
+1146,South America,Jurema
+1147,Oceania,Wagga Wagga
+1148,Southeast Asia,Angeles City
+1149,Eastern Asia,Huzhou
+1150,Southern Europe,Lora del Río
+1151,East of USA,Mount Vernon
+1152,Southern Africa,Krugersdorp
+1153,Eastern Asia,Anyang
+1154,Northern Europe,Upsala
+1155,Southeast Asia,Cainta
+1156,Northern Europe,Halmstad
+1157,South Asia,Kashan
+1158,Oceania,Porirua
+1159,Northern Europe,Widnes
+1160,Eastern Europe,Nizhyn
+1161,East of USA,Toledo
+1162,Eastern Europe,Magnitogorsk
+1163,Southeast Asia,Las Pinas
+1164,Oceania,Torquay
+1165,South of  USA ,Miami
+1166,North Africa,Abu Kabir
+1167,Eastern Asia,Xichang
+1168,Central America,Chinautla
+1169,US Center ,Lubbock
+1170,Western Europe,Gap
+1171,Western Europe,Klagenfurt
+1172,West of USA ,Phoenix
+1173,Western Europe,Verviers
+1174,Eastern Asia,Xintai
+1175,South America,Pilar
+1176,North Africa,Khouribga
+1177,Central America,Celaya
+1178,Western Europe,Witten
+1179,Eastern Asia,Qiqihar
+1180,Northern Europe,Doncaster
+1181,West Asia,Sincan
+1182,South America,Córdoba
+1183,Caribbean,Moa
+1184,Central Asia,Kokshetau
+1185,Caribbean,Fort-de-France
+1186,West of USA ,North Las Vegas
+1187,East of USA,Belleville
+1188,South America,Taubaté
+1189,Southern Europe,Vittoria
+1190,Eastern Asia,Nanning
+1191,Western Europe,Dormagen
+1192,South of  USA ,Sandy Springs
+1193,Northern Europe,Swindon
+1194,Central America,Antiguo Cuscatlán
+1195,South Asia,Kollam
+1196,West Asia,Mersin
+1197,Southern Europe,Cuenca
+1198,Eastern Asia,Hailin
+1199,Western Europe,Villenave-d'Ornon
+1200,Southern Europe,Busto Arsizio
+1201,Western Europe,Utrecht
+1202,South America,Londrina
+1203,Western Europe,Menden
+1204,Eastern Europe,Poznan
+1205,Western Europe,Villemomble
+1206,Eastern Europe,Grodno
+1207,Western Europe,Amiens
+1208,Eastern Asia,Fushun
+1209,Eastern Asia,Toyohashi
+1210,Northern Europe,Rugby
+1211,Eastern Asia,Zhongxiang
+1212,South Asia,Faridabad
+1213,Western Europe,Draguignan
+1214,Eastern Europe,Severodvinsk
+1215,Western Europe,Maisons-Alfort
+1216,South America,Erechim
+1217,Northern Europe,Bristol
+1218,Western Europe,Langenhagen
+1219,Western Europe,Bergisch Gladbach
+1220,Central America,Villa Canales
+1221,Western Europe,Pierrefitte-sur-Seine
+1222,Western Europe,Aubervilliers
+1223,Northern Europe,Clacton-on-Sea
+1224,West Asia,Denizli
+1225,South America,João Pessoa
+1226,South America,Guanambi
+1227,Southeast Asia,Bekasi
+1228,Northern Europe,Kalundborg
+1229,South Asia,Ajmer
+1230,West Africa,Kankan
+1231,South America,Santo André
+1232,East Africa,Matola
+1233,East of USA,Everett
+1234,Western Europe,Avon
+1235,Eastern Asia,Xi'an
+1236,South America,Bezerros
+1237,Western Europe,Montreuil
+1238,West Asia,Al Hillah
+1239,South America,Teresina
+1240,Western Europe,Saint-Gratien
+1241,Western Europe,Tilburg
+1242,Oceania,Darwin
+1243,West of USA ,Pleasant Grove
+1244,Southern Europe,Arezzo
+1245,Southeast Asia,Seremban
+1246,Southern Europe,Murcia
+1247,Southeast Asia,Da Nang
+1248,Eastern Asia,Jiamusi
+1249,West Asia,Ramat Aviv
+1250,Eastern Asia,Foshan
+1251,South Asia,Belgaum
+1252,Southeast Asia,Kuantan
+1253,South America,Apartadó
+1254,Central Africa,Kamina
+1255,West Asia,Dayr az Zawr
+1256,Western Europe,Cagnes-sur-Mer
+1257,Western Europe,Le Chesnay
+1258,West of USA ,Tempe
+1259,West Asia,Osmaniye
+1260,Western Europe,Linz
+1261,West Africa,Makurdi
+1262,Central America,Tepic
+1263,Northern Europe,Liverpool
+1264,Western Europe,Wolfsburg
+1265,Northern Europe,Luton
+1266,Oceania,Whyalla
+1267,Western Europe,Amstelveen
+1268,Eastern Asia,Zhengzhou
+1269,Southeast Asia,Dumai
+1270,Western Europe,Mechelen
+1271,Western Europe,Langen
+1272,Western Europe,Vichy
+1273,Central Asia,Karagandá
+1274,Western Europe,Bagneux
+1275,North Africa,Misurata
+1276,Central America,Ocotlán
+1277,Eastern Asia,Korla
+1278,East of USA,Woonsocket
+1279,Western Europe,Athis-Mons
+1280,South Asia,Ardebil
+1281,South America,Belo Horizonte
+1282,South America,Barra Mansa
+1283,Northern Europe,Bradford
+1284,Northern Europe,Vantaa
+1285,South America,Vitória da Conquista
+1286,Western Europe,Drancy
+1287,US Center ,Bloomington
+1288,Northern Europe,Manchester
+1289,Southeast Asia,Banjarmasin
+1290,Oceania,Albury
+1291,South America,Maturín
+1292,Eastern Asia,Zhuhai
+1293,Southern Europe,Getafe
+1294,Western Europe,Lunel
+1295,Western Europe,Graz
+1296,West Africa,Ouagadougou
+1297,South America,Juiz de Fora
+1298,East of USA,Dover
+1299,Western Europe,Pulheim
+1300,Caribbean,Les Abymes
+1301,South of  USA ,Huntsville
+1302,Central Africa,Bamenda
+1303,South Asia,Kota
+1304,Eastern Asia,Changwon
+1305,South America,Pinheiro
+1306,Southern Africa,East London
+1307,South Asia,Quetta
+1308,Caribbean,Nueva Gerona
+1309,Central America,Nicoya
+1310,West Africa,Ilesha
+1311,Southeast Asia,Kuching
+1312,East of USA,Providence
+1313,Southern Europe,Ancona
+1314,Eastern Asia,Beipiao
+1315,Eastern Asia,Hangzhou
+1316,West Africa,Onitsha
+1317,South America,Ilhéus
+1318,East of USA,Rochester
+1319,West Asia,Kahramanmara?
+1320,Southern Europe,Torrevieja
+1321,US Center ,Oklahoma City
+1322,Western Europe,Ronchin
+1323,Western Europe,Chilly-Mazarin
+1324,US Center ,Taylor
+1325,West Asia,Mecca
+1326,Northern Europe,Derby
+1327,Caribbean,Ciego de Ávila
+1328,Eastern Asia,Kaifeng
+1329,Southeast Asia,Padang
+1330,Southern Europe,Irun
+1331,Caribbean,Baní
+1332,Caribbean,Portmore
+1333,South Asia,Ichalkaranji
+1334,Southern Europe,Bilbao
+1335,Western Europe,Toulon
+1336,West Asia,An Nasiriyah
+1337,US Center ,Wausau
+1338,South America,Turmero
+1339,Northern Europe,Portsmouth
+1340,Eastern Europe,Makhachkala
+1341,Oceania,Forster
+1342,West Asia,Umraniye
+1343,Western Europe,Sarcelles
+1344,Western Europe,Winterthur
+1345,Western Europe,Lohne
+1346,Northern Europe,Glasgow
+1347,North Africa,Aswan
+1348,Western Europe,Angers
+1349,Central America,Los Mochis
+1350,West of USA ,Westminster
+1351,Western Europe,Mulhouse
+1352,South America,Pirapora
+1353,Central America,Salina Cruz
+1354,West of USA ,Tucson
+1355,Eastern Asia,Kunming
+1356,Eastern Asia,Shijiazhuang
+1357,Central Asia,Turkmenabat
+1358,Eastern Asia,Wuchuan
+1359,West Africa,Port Harcourt
+1360,South America,Vitória
+1361,Western Europe,Verdun
+1362,West of USA ,Loveland
+1363,Western Europe,Bron
+1364,West of USA ,Colorado Springs
+1365,South of  USA ,Raleigh
+1366,Western Europe,Saint-Genis-Laval
+1367,Western Europe,Alkmaar
+1368,South of  USA ,Pembroke Pines
+1369,Southeast Asia,Baguio City
+1370,Southern Europe,Portici
+1371,Southeast Asia,Rach Gia
+1372,US Center ,Broken Arrow
+1373,South America,Pereira
+1374,Eastern Asia,Saga
+1375,Western Europe,Dreux
+1376,Eastern Europe,Praga
+1377,West Asia,Silopi
+1378,South America,Valencia
+1379,South America,Manaus
+1380,Western Europe,Baden-Baden
+1381,South Asia,Rawalpindi
+1382,Western Europe,Brest
+1383,South America,Joinville
+1384,Western Europe,Douarnenez
+1385,Eastern Europe,Miass
+1386,Western Europe,Roissy-en-Brie
+1387,South Asia,Bilaspur
+1388,Northern Europe,Cheltenham
+1389,Western Europe,Eindhoven
+1390,East of USA,Middletown
+1391,South Asia,Imphal
+1392,Western Europe,Lattes
+1393,South America,Pucallpa
+1394,Southeast Asia,Taiping
+1395,Eastern Asia,Qitaihe
+1396,Northern Europe,Weston-super-Mare
+1397,US Center ,Springfield
+1398,Southern Europe,Salamanca
+1399,Northern Europe,Poole
+1400,South of  USA ,Fort Lauderdale
+1401,Northern Europe,Blackpool
+1402,West Africa,Zaria
+1403,East of USA,Wheeling
+1404,Eastern Asia,Tianjin
+1405,South America,Fernando de la Mora
+1406,Eastern Europe,Blagoveshchensk
+1407,Eastern Europe,Lodz
+1408,Western Europe,Beaune
+1409,South America,Itajaí
+1410,Northern Europe,Worcester
+1411,Central Africa,Maroua
+1412,Central Asia,Asjabad
+1413,South of  USA ,Miramar
+1414,Western Europe,Chemnitz
+1415,Central Africa,Kuito
+1416,South America,Presidencia Roque Sáenz Peña
+1417,South America,Valinhos
+1418,Southeast Asia,Valenzuela
+1419,South America,Caraguatatuba
+1420,Eastern Europe,Bra?ov
+1421,East Africa,Beira
+1422,West Asia,Bornova
+1423,Western Europe,Le Creusot
+1424,South of  USA ,Florence
+1425,Southern Europe,Vigevano
+1426,South America,Balneário Camboriú
+1427,Northern Europe,Bergen
+1428,South America,Bom Jesus da Lapa
+1429,West Africa,Bamako
+1430,West of USA ,Meridian
+1431,Eastern Asia,Daejeon
+1432,South Asia,Mirzapur
+1433,South America,Ariquemes
+1434,South America,Mendoza
+1435,East of USA,Lorain
+1436,Central America,Acuña
+1437,Western Europe,Quimper
+1438,West of USA ,Danville
+1439,West of USA ,Inglewood
+1440,Central America,Colón
+1441,Northern Europe,Redditch
+1442,Western Europe,Saint-Germain-en-Laye
+1443,South America,Resende
+1444,South America,Esquina
+1445,Western Europe,Le Mans
+1446,Eastern Europe,Kirovohrad
+1447,Southern Europe,Elda
+1448,Western Europe,Biarritz
+1449,South Asia,Nagpur
+1450,Central America,Heroica Zitácuaro
+1451,South America,Indaiatuba
+1452,Eastern Asia,Ningbo
+1453,Eastern Europe,Vínnytsia
+1454,Western Europe,Antony
+1455,Oceania,Bundaberg
+1456,Western Europe,Neuilly-Plaisance
+1457,Eastern Europe,Gómel
+1458,Southeast Asia,Pekanbaru
+1459,South Asia,Allahabad
+1460,South America,Chapecó
+1461,South America,Passo Fundo
+1462,Northern Europe,Crewe
+1463,South Asia,Sanandaj
+1464,Western Europe,La Seyne-sur-Mer
+1465,Central America,Apatzingán de la Constitución
+1466,Western Europe,Erfurt
+1467,South of  USA ,Little Rock
+1468,South Asia,Jalalabad
+1469,Western Europe,Annecy
+1470,Southern Europe,Pescara
+1471,West of USA ,Sacramento
+1472,Southern Europe,Reggio nell'Emilia
+1473,Eastern Asia,Wafangdian
+1474,South Asia,Shushtar
+1475,Southern Africa,Gaborone
+1476,South Asia,Aurangabad
+1477,Western Europe,Antibes
+1478,Oceania,Port Macquarie
+1479,West Asia,Karaman
+1480,South America,Quixadá
+1481,Western Europe,Valenciennes
+1482,East of USA,Hackensack
+1483,Southern Europe,Valladolid
+1484,West Africa,Kandi
+1485,Western Europe,Wetter (Ruhr)
+1486,West Asia,Al Hufuf
+1487,South America,Tianguá
+1488,South America,San Bernardo
+1489,Oceania,Blenheim
+1490,Northern Europe,Tamworth
+1491,Eastern Europe,Bacau
+1492,Central America,Coacalco
+1493,Eastern Asia,Tengzhou
+1494,Southern Europe,Monza
+1495,South America,Linden
+1496,South America,Punta Arenas
+1497,Central America,Madero
+1498,Western Europe,Laon
+1499,Western Europe,Wasquehal
+1500,US Center ,Park Ridge
+1501,South America,Cartago
+1502,South of  USA ,Auburn
+1503,Western Europe,Saint-Chamond
+1504,Eastern Europe,Brest
+1505,Central Africa,Bukavu
+1506,South Asia,Hamadán
+1507,Eastern Asia,Hiratsuka
+1508,Eastern Asia,Xiamen
+1509,South America,Campina Grande
+1510,Western Europe,Bottrop
+1511,South America,Feira de Santana
+1512,Western Europe,Magdeburg
+1513,Central America,Guaymas
+1514,Southern Europe,Burgos
+1515,South America,São Pedro da Aldeia
+1516,US Center ,Mcallen
+1517,South Asia,Bihar Sharif
+1518,West Africa,Benin City
+1519,Southern Europe,Fano
+1520,Western Europe,Douai
+1521,South of  USA ,Arlington
+1522,South Asia,Teherán
+1523,Northern Europe,Stockport
+1524,South Asia,Qom
+1525,West Asia,Adana
+1526,Northern Europe,York
+1527,Canada,Vancouver
+1528,West of USA ,Lake Forest
+1529,Central America,Guatemala City
+1530,Western Europe,Evreux
+1531,Eastern Europe,Bélgorod
+1532,South America,Rancagua
+1533,Eastern Europe,Sterlitamak
+1534,Western Europe,Wattrelos
+1535,West Asia,Jizán
+1536,Eastern Asia,Leshan
+1537,South America,Brumado
+1538,Western Europe,Pertuis
+1539,Southern Europe,Sesto San Giovanni
+1540,South America,Águas Lindas de Goiás
+1541,South America,Bahía Blanca
+1542,Eastern Europe,Warsaw
+1543,East Africa,Kigali
+1544,West of USA ,Kent
+1545,US Center ,Midland
+1546,Eastern Europe,Sofia
+1547,South America,Maceió
+1548,Western Europe,Noisy-le-Sec
+1549,East of USA,Lancaster
+1550,Southern Europe,Marina di Carrara
+1551,South America,Vacaria
+1552,South of  USA ,Georgetown
+1553,Southern Europe,Trapani
+1554,West of USA ,Eugene
+1555,Oceania,Melton
+1556,Northern Europe,Sonderborg
+1557,Northern Europe,Wakefield
+1558,Western Europe,Deuil-la-Barre
+1559,Eastern Europe,Plovdiv
+1560,West Asia,Etimesgut
+1561,North Africa,Wad Madani
+1562,Eastern Asia,Wuchang
+1563,South Asia,Raipur
+1564,US Center ,Laredo
+1565,South of  USA ,Richmond
+1566,East of USA,East Orange
+1567,Western Europe,Garbsen
+1568,Eastern Europe,Zaporiyia
+1569,Southern Europe,Foggia
+1570,Western Europe,Zurich
+1571,Western Europe,Freiburg
+1572,South America,Pouso Alegre
+1573,West Africa,Bouake
+1574,West of USA ,San Gabriel
+1575,Southern Europe,Vignola
+1576,West Asia,Batman
+1577,Western Europe,Gelsenkirchen
+1578,Eastern Asia,Xianyang
+1579,Canada,Laval
+1580,Western Europe,Friedrichshafen
+1581,Eastern Asia,Changsha
+1582,South of  USA ,Nashville
+1583,Northern Europe,Aylesbury
+1584,Western Europe,Vincennes
+1585,Western Europe,Rillieux-la-Pape
+1586,South America,Montevideo
+1587,Southern Europe,Aprilia
+1588,Western Europe,Saint-Laurent-du-Var
+1589,Central America,Villahermosa
+1590,Western Europe,Ajaccio
+1591,Eastern Europe,Krasnyy Luch
+1592,Oceania,Mandurah
+1593,West of USA ,Redlands
+1594,South America,São Luís
+1595,Western Europe,Viersen
+1596,Southern Europe,Brescia
+1597,Western Europe,Clamart
+1598,South America,Barreirinhas
+1599,West Asia,Elazig
+1600,South America,Sapucaia do Sul
+1601,Southern Europe,Pistoia
+1602,South America,Araucária
+1603,West of USA ,Peoria
+1604,Eastern Europe,Mykolayiv
+1605,Western Europe,Mantes-la-Jolie
+1606,Eastern Asia,Liaoyang
+1607,Western Europe,Colomiers
+1608,Southern Europe,Albacete
+1609,South Asia,Mysore
+1610,West Asia,Samsun
+1611,Western Europe,Le Blanc-Mesnil
+1612,Western Europe,Moissy-Cramayel
+1613,Northern Europe,Rochdale
+1614,South Asia,Bhatpara
+1615,Southern Europe,Zamora
+1616,East of USA,Gaithersburg
+1617,Oceania,Whangarei
+1618,Western Europe,Montauban
+1619,Central Asia,Termez
+1620,Canada,London
+1621,South Asia,Kalyan
+1622,Southeast Asia,San Pedro
+1623,South Asia,Amravati
+1624,Western Europe,Moers
+1625,Western Europe,Cherbourg-Octeville
+1626,Eastern Asia,Ube
+1627,South Asia,Aligudarz
+1628,Southern Europe,Ponferrada
+1629,East of USA,Akron
+1630,US Center ,Saint Louis
+1631,Western Europe,Cannes
+1632,South America,Chincha Alta
+1633,Central America,Temixco
+1634,Eastern Asia,Takatsuki
+1635,South America,Mococa
+1636,Western Europe,Muret
+1637,North Africa,Benghazi
+1638,South Asia,Ahvaz
+1639,South Asia,Mau
+1640,West Asia,Kayseri
+1641,West Asia,Amman
+1642,Northern Europe,Oslo
+1643,US Center ,Sioux Falls
+1644,Southern Europe,Alcobendas
+1645,Central America,Orizaba
+1646,East Africa,Nakuru
+1647,Eastern Europe,Rybinsk
+1648,Western Europe,Haarlem
+1649,Northern Europe,Birkenhead
+1650,North Africa,Boghni
+1651,South America,Cotia
+1652,Eastern Europe,Vladímir
+1653,East Africa,Chingola
+1654,West Africa,Minna
+1655,Western Europe,Oullins
+1656,South America,Juazeiro
+1657,Oceania,Launceston
+1658,Southern Europe,Benevento
+1659,Central America,San Cristóbal de Las Casas
+1660,South America,Guatire
+1661,Western Europe,Yerres
+1662,North Africa,Ad Diwem
+1663,Southern Europe,Fiumicino
+1664,Eastern Asia,Weihai
+1665,Southern Europe,Elx
+1666,Western Europe,Vanves
+1667,Northern Europe,Nacka
+1668,West Africa,Jos
+1669,South Asia,Tongi
+1670,South Asia,Jodhpur
+1671,Northern Europe,Kettering
+1672,South Asia,Chandigarh
+1673,West of USA ,Orem
+1674,East of USA,Auburn
+1675,US Center ,Noblesville
+1676,Western Europe,Les Pavillons-sous-Bois
+1677,South Asia,Kazerun
+1678,Western Europe,Epinal
+1679,South America,Arauca
+1680,South Asia,Coimbatore
+1681,US Center ,South Bend
+1682,Eastern Europe,Ostrava
+1683,East of USA,Bethlehem
+1684,Eastern Asia,Changzhou
+1685,Eastern Europe,Usol'ye-Sibirskoye
+1686,Eastern Asia,Jieyang
+1687,Western Europe,Purmerend
+1688,Western Europe,Pontivy
+1689,Southern Africa,Ulundi
+1690,West Africa,Saint-Louis
+1691,US Center ,Columbus
+1692,Western Europe,Basel
+1693,East of USA,Franklin
+1694,East of USA,Marion
+1695,Eastern Asia,Tongchuan
+1696,Western Europe,Fontenay-le-Comte
+1697,West of USA ,Caldwell
+1698,Eastern Asia,Changshu
+1699,Northern Europe,Loughborough
+1700,Southern Europe,Trieste
+1701,South America,Florencia
+1702,South America,Taboão da Serra
+1703,Southern Europe,Pozzuoli
+1704,West of USA ,Long Beach
+1705,East of USA,New Brunswick
+1706,South of  USA ,Waynesboro
+1707,South America,Oruro
+1708,West Asia,Erzurum
+1709,Western Europe,Auch
+1710,South America,Itamaraju
+1711,Eastern Asia,Kure
+1712,South Asia,Fasa
+1713,Central America,Toluca
+1714,West Asia,Tripoli
+1715,Western Europe,Longjumeau
+1716,West Asia,Amasya
+1717,Eastern Asia,Jiaozuo
+1718,Northern Europe,Bideford
+1719,Northern Europe,Huddinge
+1720,East Africa,Mbeya
+1721,Northern Europe,Great Yarmouth
+1722,Southern Europe,Cosenza
+1723,Southern Europe,Tuzla
+1724,South America,Campo Grande
+1725,South America,Jacareí
+1726,Eastern Asia,Matsudo
+1727,East Africa,Maputo
+1728,Western Europe,Solingen
+1729,South of  USA ,Apopka
+1730,Southern Europe,Badalona
+1731,South America,Pato Branco
+1732,Western Europe,Haguenau
+1733,Oceania,Paraparaumu
+1734,South America,Guarapuava
+1735,Central America,Choloma
+1736,West Asia,Ceyhan
+1737,South America,Jequié
+1738,Eastern Asia,Tangshan
+1739,Western Europe,Trappes
+1740,East Africa,Arusha
+1741,East of USA,New Rochelle
+1742,South America,Diadema
+1743,South America,Piura
+1744,West Asia,Polatli
+1745,Western Europe,Aix-en-Provence
+1746,West of USA ,Sierra Vista
+1747,West of USA ,Las Vegas
+1748,Eastern Asia,Himeji
+1749,South Asia,Arak
+1750,Northern Europe,Middlesbrough
+1751,Central Asia,Temirtau
+1752,US Center ,Sheboygan
+1753,South America,Chimbote
+1754,Eastern Asia,Hengyang
+1755,Oceania,Rotorua
+1756,South America,Cartagena
+1757,West of USA ,Renton
+1758,Southern Europe,Foligno
+1759,West Asia,Medina
+1760,Eastern Asia,Anshan
+1761,Southern Europe,Verona
+1762,Western Europe,Nancy
+1763,Western Europe,Nanterre
+1764,US Center ,La Porte
+1765,Northern Europe,Peterborough
+1766,South of  USA ,Chesapeake
+1767,South Asia,Sukkur
+1768,South Asia,Salem
+1769,West Asia,Salihli
+1770,South America,Palmira
+1771,Southern Europe,Siena
+1772,Eastern Asia,Kita-ku
+1773,South Asia,Gujranwala
+1774,West of USA ,Lancaster
+1775,West of USA ,Vallejo
+1776,Western Europe,Den Helder
+1777,Western Europe,Leverkusen
+1778,Canada,Brampton
+1779,US Center ,Eagan
+1780,Western Europe,Rheine
+1781,Central America,Chetumal
+1782,Northern Europe,Taunton
+1783,West of USA ,Spokane
+1784,West Asia,Al Amarah
+1785,Eastern Europe,Pilsen
+1786,Eastern Asia,Shulan
+1787,West of USA ,Draper
+1788,US Center ,Eau Claire
+1789,South America,Rio Grande
+1790,South America,Huancayo
+1791,West Africa,Ikot Ekpene
+1792,South Asia,Bhubaneswar
+1793,Western Europe,Pessac
+1794,Western Europe,Thonon-les-Bains
+1795,East Africa,Chililabombwe
+1796,Caribbean,Gonaïves
+1797,Eastern Europe,Mazyr
+1798,Central Africa,Mbuji-mayi
+1799,Eastern Europe,Cheliábinsk
+1800,Eastern Europe,Gliwice
+1801,South America,Americana
+1802,West Asia,Yalova
+1803,Eastern Europe,Lisichansk
+1804,South America,Catia La Mar
+1805,Southern Europe,Vigo
+1806,Canada,Brantford
+1807,South of  USA ,Charlottesville
+1808,Eastern Asia,Huaihua
+1809,Eastern Europe,Gubkin
+1810,South America,Uberaba
+1811,Western Europe,Mons-en-Baroeul
+1812,Eastern Asia,Lanxi
+1813,Western Europe,Dorsten
+1814,Northern Europe,Exeter
+1815,Western Europe,Tarbes
+1816,Northern Europe,Eastbourne
+1817,West Asia,Konya
+1818,South America,San Nicolás de los Arroyos
+1819,East of USA,Hamilton
+1820,Eastern Asia,Gaoyou
+1821,Eastern Asia,Wuxi
+1822,South America,Piedecuesta
+1823,South Asia,Rafsanjan
+1824,Central America,Lagos de Moreno
+1825,Southeast Asia,Jember
+1826,Oceania,Palmerston
+1827,West Africa,Nzerekore
+1828,Western Europe,Bayonne
+1829,Northern Europe,Watford
+1830,Oceania,Queanbeyan
+1831,North Africa,Mallawi
+1832,Western Europe,Avignon
+1833,West Asia,Van
+1834,West Asia,Bolu
+1835,Western Europe,Ginebra
+1836,Western Europe,Castrop-Rauxel
+1837,Southern Europe,Bari
+1838,Eastern Asia,Huizhou
+1839,Western Europe,Spijkenisse
+1840,South Asia,Thiruvananthapuram
+1841,Central America,Ciudad del Carmen
+1842,South America,Recife
+1843,Northern Europe,Swansea
+1844,West of USA ,Oakland
+1845,South Asia,Varanasi
+1846,Western Europe,Pontoise
+1847,Western Europe,Heilbronn
+1848,Western Europe,Les Herbiers
+1849,Eastern Asia,Shuangyashan
+1850,Eastern Europe,Arkhangelsk
+1851,Eastern Asia,Ulan Bator
+1852,Eastern Asia,Nanchang
+1853,Western Europe,Fontaine
+1854,Northern Europe,Karlstad
+1855,South America,Castanhal
+1856,Western Europe,Krefeld
+1857,Northern Europe,Wigan
+1858,East of USA,Freeport
+1859,Eastern Asia,Lanzhou
+1860,South America,El Limón
+1861,Central Africa,Lubumbashi
+1862,Eastern Asia,Weifang
+1863,South America,Maracay
+1864,Western Europe,Fontenay-aux-Roses
+1865,Southern Europe,Braga
+1866,Western Europe,Marly-le-Roi
+1867,Western Europe,Neuilly-sur-Marne
+1868,West of USA ,Manteca
+1869,East of USA,Medina
+1870,South Asia,Khomeynishahr
+1871,Western Europe,Eragny
+1872,West of USA ,Gilbert
+1873,Western Europe,Eggenstein-Leopoldshafen
+1874,Eastern Europe,Giurgiu
+1875,West Asia,Mascate
+1876,Western Europe,Aachen
+1877,East of USA,Troy
+1878,East of USA,Waterbury
+1879,Western Europe,Thionville
+1880,Southern Europe,Latina
+1881,Southeast Asia,Purwokerto
+1882,Northern Europe,Runcorn
+1883,Western Europe,Caen
+1884,South Asia,Rajkot
+1885,South Asia,Lucknow
+1886,Northern Europe,Lund
+1887,South America,Serra
+1888,West of USA ,Glendale
+1889,South America,Tupã
+1890,Western Europe,Leuven
+1891,West Africa,Funtua
+1892,West of USA ,Pasadena
+1893,Western Europe,Les Pennes-Mirabeau
+1894,Western Europe,Clichy-sous-Bois
+1895,Oceania,Wodonga
+1896,Southern Europe,Treviso
+1897,Western Europe,Suresnes
+1898,Northern Europe,Dunstable
+1899,Western Europe,Vallauris
+1900,South America,San Lorenzo
+1901,Oceania,Palmerston North
+1902,Southeast Asia,Antipolo
+1903,South America,Ribeirão Preto
+1904,Northern Europe,Garforth
+1905,US Center ,Columbia
+1906,West Asia,Malatya
+1907,South America,Petare
+1908,Western Europe,Cottbus
+1909,West Africa,Mopti
+1910,South Asia,Ludhiana
+1911,Western Europe,Ris-Orangis
+1912,Eastern Asia,Xinshi
+1913,Eastern Europe,Hradec Králové
+1914,Western Europe,Villeneuve-le-Roi
+1915,West Asia,Kocaeli
+1916,West Asia,Karliova
+1917,Eastern Europe,Ivano-Frankivs'k
+1918,West of USA ,Laguna Niguel
+1919,Southern Africa,Windhoek
+1920,West of USA ,Roseville
+1921,Western Europe,Almelo
+1922,Western Europe,Rueil-Malmaison
+1923,Eastern Asia,Jilin
+1924,Western Europe,Brandenburgo
+1925,West Asia,Bingöl
+1926,Southern Africa,Volksrust
+1927,US Center ,Garden City
+1928,West Africa,Bo
+1929,West of USA ,Arvada
+1930,Eastern Asia,Yokkaichi
+1931,Western Europe,Siegen
+1932,Eastern Asia,Tongling
+1933,Western Europe,Nijmegen
+1934,Eastern Europe,Derbent
+1935,South America,Jundiaí
+1936,Central America,Silao
+1937,West Asia,Eskisehir
+1938,Western Europe,Coudekerque-Branche
+1939,Caribbean,Cárdenas
+1940,Eastern Asia,Zhanjiang
+1941,West of USA ,Brentwood
+1942,South Asia,Kukatpalli
+1943,Western Europe,Langenfeld
+1944,West of USA ,Santa Clara
+1945,South of  USA ,Smyrna
+1946,Central America,Cholula
+1947,US Center ,Grapevine
+1948,Central America,Ixtapaluca
+1949,South America,Barreiras
+1950,Northern Europe,East Kilbride
+1951,Western Europe,Recklinghausen
+1952,Eastern Asia,Atsugacho
+1953,South America,Itaituba
+1954,Oceania,Gisborne
+1955,Western Europe,Erlangen
+1956,West Asia,Turgutlu
+1957,West of USA ,Portland
+1958,Western Europe,Hamme
+1959,Western Europe,Bourges
+1960,Eastern Asia,Anjo
+1961,US Center ,Richmond
+1962,Southern Europe,Torre del Greco
+1963,Western Europe,Velbert
+1964,Western Europe,Mont-de-Marsan
+1965,Western Europe,Naumburg
+1966,Eastern Europe,Roman
+1967,Western Europe,Saint-Cyr-sur-Loire
+1968,Central America,Fresnillo de González Echeverría
+1969,South of  USA ,Virginia Beach
+1970,West of USA ,Carlsbad
+1971,Eastern Asia,Chaohu
+1972,Eastern Asia,Yuanjiang
+1973,US Center ,Waco
+1974,Northern Europe,Cumbernauld
+1975,South America,Petrópolis
+1976,US Center ,Rockford
+1977,West Africa,Shagamu
+1978,South America,Itaúna
+1979,Eastern Asia,Jiangmen
+1980,West Asia,Rize
+1981,Eastern Europe,Zabrze
+1982,Eastern Europe,Nysa
+1983,Central Asia,Dzhezkazgan
+1984,Southern Europe,Quartu Sant'Elena
+1985,Western Europe,Miramas
+1986,Southeast Asia,Nakhon Ratchasima
+1987,South America,Comodoro Rivadavia
+1988,Northern Europe,Livingston
+1989,West of USA ,San Bernardino
+1990,South America,Passos
+1991,Western Europe,Domont
+1992,Southeast Asia,Kota Kinabalu
+1993,Southern Europe,Brindisi
+1994,East Africa,Quelimane
+1995,Western Europe,Roubaix
+1996,West Africa,Natitingou
+1997,Central Asia,Taldyqorghan
+1998,Eastern Asia,Dalian
+1999,South America,Cabimas
+2000,South America,Franca
+2001,West of USA ,Rio Rancho
+2002,Southern Europe,Capua
+2003,Central Africa,Loubomo
+2004,South of  USA ,Hendersonville
+2005,West of USA ,Santa Ana
+2006,Northern Europe,Southampton
+2007,Western Europe,Montfermeil
+2008,South of  USA ,Pompano Beach
+2009,East Africa,Gulu
+2010,South America,Oriximiná
+2011,East Africa,Dire Dawa
+2012,Central America,Delicias
+2013,Southern Europe,Asti
+2014,Northern Europe,Rotherham
+2015,Southern Europe,Treviglio
+2016,South Asia,Zanyán
+2017,South of  USA ,Hollywood
+2018,West Asia,Mezitli
+2019,Western Europe,Calais
+2020,Western Europe,Roosendaal
+2021,Western Europe,Valence
+2022,Northern Europe,Bebington
+2023,Eastern Asia,Jiangyan
+2024,Northern Europe,Kotka
+2025,Western Europe,Bressuire
+2026,South America,Itapetininga
+2027,West Africa,Ugep
+2028,West Asia,Homs
+2029,Western Europe,Doetinchem
+2030,Canada,Guelph
+2031,East of USA,Dublín
+2032,South Asia,Ujjain
+2033,Eastern Europe,Poltava
+2034,US Center ,Elkhart
+2035,US Center ,Elmhurst
+2036,South America,Charallave
+2037,Eastern Europe,Kaliningrado
+2038,Northern Europe,Woking
+2039,West of USA ,Whittier
+2040,Western Europe,Goussainville
+2041,Western Europe,Enschede
+2042,Central America,Teziutlán
+2043,Western Europe,Lannion
+2044,Western Europe,Metz
+2045,West Asia,Iskenderun
+2046,South America,Calama
+2047,Central America,Ensenada
+2048,US Center ,Rochester
+2049,Western Europe,Kassel
+2050,East of USA,Columbia
+2051,Western Europe,Euskirchen
+2052,South America,Navegantes
+2053,South America,Franco da Rocha
+2054,South America,São José dos Campos
+2055,Eastern Europe,Khasavyurt
+2056,Western Europe,Auxerre
+2057,South Asia,Vijayawada
+2058,Eastern Asia,Matsubara
+2059,Western Europe,Saint-Brieuc
+2060,Southern Europe,El Ejido
+2061,Western Europe,Lorient
+2062,Western Europe,Massy
+2063,Western Europe,Montbrison
+2064,Eastern Asia,Pingxiang
+2065,Southern Europe,Lucca
+2066,West Asia,Sivas
+2067,Western Europe,Montereau-Fault-Yonne
+2068,West of USA ,Oceanside
+2069,West Africa,Thies Nones
+2070,South America,Montes Claros
+2071,West Asia,Duzce
+2072,Eastern Europe,Drogobych
+2073,Northern Europe,Kristiansand
+2074,South America,Montenegro
+2075,West Asia,Be'er Sheva
+2076,Eastern Europe,Ploiesti
+2077,Eastern Asia,Handa
+2078,Canada,Burlington
+2079,Northern Europe,Maidstone
+2080,Northern Europe,Lincoln
+2081,West of USA ,Santa Barbara
+2082,Northern Europe,Frederiksberg
+2083,South America,Umuarama
+2084,Western Europe,Leoben
+2085,Southern Europe,Getxo
+2086,Northern Europe,Halesowen
+2087,South Asia,Patna
+2088,Western Europe,Gardanne
+2089,Northern Europe,Bognor Regis
+2090,Canada,Markham
+2091,Eastern Europe,Sosnowiec
+2092,North Africa,Larache
+2093,Western Europe,Chaville
+2094,Central America,Tapachula
+2095,East of USA,Parma
+2096,Central America,Progreso
+2097,South Asia,Rajshahi
+2098,Canada,Winnipeg
+2099,Northern Europe,Walsall
+2100,East of USA,Quincy
+2101,Northern Europe,Tartu
+2102,South Asia,Nellore
+2103,Western Europe,Sannois
+2104,West Asia,Ajman
+2105,Eastern Asia,Hefei
+2106,Western Europe,Sanary-sur-Mer
+2107,Oceania,Traralgon
+2108,South of  USA ,Hickory
+2109,US Center ,Naperville
+2110,South Asia,Patiala
+2111,South Asia,Kochi
+2112,South Asia,Bijapur
+2113,South America,Cipolletti
+2114,South America,Asunción
+2115,West of USA ,Henderson
+2116,Eastern Europe,Berdychiv
+2117,Western Europe,Lens
+2118,Southern Europe,Jerez de la Frontera
+2119,Northern Europe,Hamar
+2120,South America,Bagé
+2121,Northern Europe,Burnley
+2122,South America,Armenia
+2123,Southern Europe,Bolzano
+2124,Western Europe,Weimar
+2125,North Africa,Sohag
+2126,Western Europe,Elbeuf
+2127,Southern Europe,Nicosia
+2128,Canada,Whitby
+2129,Western Europe,Lausanne
+2130,Western Europe,Capelle aan den IJssel
+2131,Eastern Europe,Yaroslavl
+2132,Southern Europe,Barakaldo
+2133,East Africa,Mbinga
+2134,Western Europe,Kortrijk
+2135,East of USA,Bayonne
+2136,US Center ,Port Arthur
+2137,South America,Ilo
+2138,South Asia,Abadan
+2139,South Asia,Ghaziabad
+2140,East Africa,Yibuti
+2141,Central America,Guasave
+2142,Eastern Asia,Funabashi
+2143,Southern Europe,Girona
+2144,East Africa,Chimoio
+2145,South of  USA ,Delray Beach
+2146,East of USA,Mason
+2147,Western Europe,Lisieux
+2148,West of USA ,La Mesa
+2149,Northern Europe,Cambridge
+2150,Eastern Europe,Irkutsk
+2151,Southeast Asia,Manado
+2152,West of USA ,Citrus Heights
+2153,Southeast Asia,Balikpapan
+2154,West of USA ,Parker
+2155,Western Europe,Villeneuve-d'Ascq
+2156,Northern Europe,Northampton
+2157,Western Europe,Narbonne
+2158,South Asia,Kolhapur
+2159,South Asia,Mardan
+2160,Eastern Europe,Radom
+2161,Western Europe,Niort
+2162,Eastern Asia,Linyi
+2163,Western Europe,Pau
+2164,Central America,Iguala
+2165,US Center ,San Angelo
+2166,Southern Europe,Lugo
+2167,Caribbean,Spanish Town
+2168,South Asia,Dhule
+2169,South America,Arica
+2170,Western Europe,Norderstedt
+2171,Eastern Europe,Opole
+2172,South America,Uruguaiana
+2173,East Africa,Mahajanga
+2174,Northern Europe,Gloucester
+2175,South America,Francisco Beltrão
+2176,Southern Europe,Vitoria
+2177,South Asia,Ambattur
+2178,Western Europe,Carquefou
+2179,Eastern Europe,Dabrowa Gornicza
+2180,South America,Lins
+2181,South America,Santana de Parnaíba
+2182,Northern Europe,Chelmsford
+2183,US Center ,Holland
+2184,South Asia,Zahedan
+2185,South America,Gaspar
+2186,East of USA,Lowell
+2187,South America,Criciúma
+2188,Caribbean,Bajos de Haina
+2189,Eastern Europe,Bialystok
+2190,South Asia,Tirunelveli
+2191,South America,Las Piedras
+2192,North Africa,Bilbeis
+2193,South Asia,Sargodha
+2194,West Asia,Tokat
+2195,Western Europe,Troyes
+2196,Eastern Asia,Yuci
+2197,US Center ,Abilene
+2198,South Asia,Bhavnagar
+2199,Northern Europe,Littlehampton
+2200,Western Europe,Brive-la-Gaillarde
+2201,West of USA ,Escondido
+2202,East Africa,Mogadishu
+2203,South America,Mossoró
+2204,Eastern Asia,Huainan
+2205,Southern Europe,Perugia
+2206,East Africa,Epworth
+2207,Eastern Asia,Zaozhuang
+2208,Eastern Asia,Neijiang
+2209,Eastern Asia,Chaoyang
+2210,Southern Europe,Pamplona
+2211,Western Europe,Ingolstadt
+2212,Eastern Asia,Sanya
+2213,US Center ,Lawrence
+2214,South America,Jaboticabal
+2215,East of USA,New Bedford
+2216,West Africa,Mubi
+2217,Northern Europe,Oldham
+2218,Western Europe,Herten
+2219,Western Europe,Wels
+2220,South Asia,Tiruchchirappalli
+2221,East of USA,Westfield
+2222,Eastern Asia,Guilin
+2223,Oceania,Taupo
+2224,Eastern Asia,Kaiyuan
+2225,Eastern Asia,Anqing
+2226,South America,Portoviejo
+2227,Central America,Puerto Vallarta
+2228,South of  USA ,Montgomery
+2229,South America,Grajaú
+2230,Southern Africa,Stanger
+2231,East of USA,Yonkers
+2232,West Asia,Bene Beraq
+2233,Eastern Asia,Zhaoyuan
+2234,Oceania,Warrnambool
+2235,Western Europe,Landerneau
+2236,Western Europe,Choisy-le-Roi
+2237,Eastern Europe,Baia Mare
+2238,Northern Europe,Shrewsbury
+2239,Eastern Europe,Berdyans'k
+2240,Southeast Asia,Can Tho
+2241,Canada,Saanich
+2242,South Asia,Bhatinda
+2243,Oceania,Broken Hill
+2244,South America,Bragança Paulista
+2245,Eastern Europe,Sibiu
+2246,West Asia,Haifa
+2247,US Center ,Burlington
+2248,South America,Boa Vista
+2249,Western Europe,Neubrandenburg
+2250,Central America,Acayucan
+2251,Northern Europe,Drammen
+2252,Northern Europe,Haninge
+2253,Oceania,Alice Springs
+2254,Northern Europe,Slough
+2255,South Asia,Bikaner
+2256,Canada,Gatineau
+2257,Western Europe,Saint-Herblain
+2258,Western Europe,Vaulx-en-Velin
+2259,South America,Teresópolis
+2260,Oceania,Kwinana
+2261,Southern Africa,Springs
+2262,Southeast Asia,Mataram
+2263,East of USA,Milford
+2264,Western Europe,La Madeleine
+2265,Western Europe,Taverny
+2266,East of USA,Kent
+2267,South America,Paranaguá
+2268,Eastern Asia,Yiyang
+2269,Eastern Europe,Burgas
+2270,Northern Europe,Kilwinning
+2271,West of USA ,Longview
+2272,Eastern Asia,Aew?l-li
+2273,South America,Talcahuano
+2274,Southern Europe,Lorca
+2275,Western Europe,Agde
+2276,West Africa,Brikama
+2277,South America,Novo Cruzeiro
+2278,Western Europe,Saint-Malo
+2279,Northern Europe,Hereford
+2280,Eastern Asia,Hirakata
+2281,South Asia,Herat
+2282,Northern Europe,South Shields
+2283,West Asia,Esenyurt
+2284,Southern Europe,Taranto
+2285,Western Europe,Lomme
+2286,Western Europe,Cholet
+2287,Southern Europe,Torremolinos
+2288,US Center ,Des Plaines
+2289,US Center ,Woodstock
+2290,West Africa,Nouakchott
+2291,Eastern Europe,Drobeta-Turnu Severin
+2292,Eastern Europe,Kramators'k
+2293,South America,Chillán
+2294,US Center ,Dearborn Heights
+2295,South America,Trinidad
+2296,Eastern Asia,Zhangjiakou
+2297,Western Europe,Paderborn
+2298,East of USA,Bristol
+2299,Eastern Asia,Changde
+2300,South America,Buriticupu
+2301,Western Europe,Annemasse
+2302,US Center ,Edmond
+2303,Northern Europe,Sale
+2304,Western Europe,Deventer
+2305,Southeast Asia,Kuala Terengganu
+2306,Southern Europe,Talavera de la Reina
+2307,South America,Pontes e Lacerda
+2308,Southern Europe,San Severo
+2309,Northern Europe,Dundee
+2310,Western Europe,Tournefeuille
+2311,Western Europe,Nogent-sur-Oise
+2312,Northern Europe,Siauliai
+2313,Eastern Asia,Zhangzhou
+2314,Southern Europe,Sarajevo
+2315,South Asia,Shahreza
+2316,Eastern Asia,Yangzhou
+2317,US Center ,Decatur
+2318,South America,Palhoça
+2319,South of  USA ,Louisville
+2320,South Asia,Sangli
+2321,South Asia,Madurai
+2322,Eastern Europe,Kremenchuk
+2323,South America,Colombo
+2324,East of USA,Cincinnati
+2325,West of USA ,Tigard
+2326,South America,Dourados
+2327,US Center ,Round Rock
+2328,West of USA ,Encinitas
+2329,Eastern Europe,Bytom
+2330,South Asia,Amritsar
+2331,Southeast Asia,Tangerang
+2332,East Africa,Kitwe
+2333,Eastern Asia,Wuhai
+2334,West Africa,Bisáu
+2335,East Africa,Kasama
+2336,North Africa,Al Mahallah al Kubra
+2337,Eastern Europe,Banska Bystrica
+2338,Western Europe,Neu-Ulm
+2339,North Africa,Qena
+2340,East Africa,Shinyanga
+2341,Oceania,Murray Bridge
+2342,West of USA ,Chandler
+2343,South Asia,Yazd
+2344,Western Europe,Dieppe
+2345,South of  USA ,Tallahassee
+2346,Eastern Asia,Ninghai
+2347,Canada,Kingston
+2348,Eastern Asia,Yushu
+2349,South America,Bolívar
+2350,Southeast Asia,Calamba
+2351,Eastern Asia,Taizhou
+2352,Eastern Asia,Zhoukou
+2353,Oceania,Armidale
+2354,South America,Cruz das Almas
+2355,South America,Duitama
+2356,Central America,Villa Frontera
+2357,Central Asia,Kostanái
+2358,West Asia,Baqubah
+2359,South of  USA ,Kissimmee
+2360,Western Europe,Hautmont
+2361,Oceania,Tauranga
+2362,East of USA,Cuyahoga Falls
+2363,South America,Gravataí
+2364,South Asia,Rohtak
+2365,South of  USA ,Knoxville
+2366,West Asia,Gaziemir
+2367,US Center ,La Crosse
+2368,Canada,Hamilton
+2369,Eastern Europe,Stara Zagora
+2370,Central America,Tampico
+2371,South America,Ibiúna
+2372,South America,Valledupar
+2373,South Asia,Masjed Soleyman
+2374,Southern Europe,Sabadell
+2375,Canada,St. Catharines
+2376,Northern Europe,Odense
+2377,South America,Camaçari
+2378,Northern Europe,Vilna
+2379,West Asia,Trebisonda
+2380,Central Africa,Garoua
+2381,Southern Europe,Acireale
+2382,East of USA,Chester
+2383,Western Europe,Illkirch-Graffenstaden
+2384,Western Europe,Meaux
+2385,Western Europe,Marignane
+2386,South Asia,Durg
+2387,Central Africa,Kisangani
+2388,South America,Cajamarca
+2389,West Asia,Isparta
+2390,Eastern Asia,Heze
+2391,US Center ,San Marcos
+2392,Canada,Oshawa
+2393,US Center ,Marion
+2394,North Africa,Bugía
+2395,Western Europe,Chaumont
+2396,Central America,Chilpancingo
+2397,Western Europe,Plaisir
+2398,Western Europe,Carpentras
+2399,South Asia,Saveh
+2400,Eastern Europe,Botosani
+2401,West Asia,Ras al Khaymah
+2402,Northern Europe,Hastings
+2403,Northern Europe,Nuneaton
+2404,East Africa,Mutare
+2405,Eastern Europe,Liberec
+2406,Western Europe,Halluin
+2407,Southern Africa,Newcastle
+2408,South America,Guayaquil
+2409,South Asia,Khorramabad
+2410,US Center ,Haltom City
+2411,South America,Sogamoso
+2412,South America,Barcelona
+2413,Southeast Asia,San Jose del Monte
+2414,Western Europe,Bondy
+2415,Western Europe,Hattingen
+2416,South Asia,Birjand
+2417,East Africa,Lichinga
+2418,Canada,Richmond Hill
+2419,Western Europe,Gronau
+2420,Eastern Asia,Handan
+2421,South of  USA ,Gastonia
+2422,Western Europe,Mauguio
+2423,US Center ,Highland Park
+2424,Canada,Regina
+2425,West of USA ,Moreno Valley
+2426,West Asia,Akhisar
+2427,South America,Bello
+2428,West of USA ,Vancouver
+2429,West of USA ,Woodland
+2430,West of USA ,Bellevue
+2431,Western Europe,Mougins
+2432,South America,Tatuí
+2433,South of  USA ,Murfreesboro
+2434,Eastern Asia,Jining
+2435,South America,Santa Fe
+2436,Caribbean,San Fernando
+2437,Central America,Sahuayo de José María Morelos
+2438,South America,Uberlândia
+2439,West Asia,Mardin
+2440,West of USA ,Santa Maria
+2441,West Africa,Gusau
+2442,South Asia,Hapur
+2443,Northern Europe,Harlow
+2444,South America,Valparaíso
+2445,South America,Cúa
+2446,Northern Europe,Klaip?da
+2447,Northern Europe,Newcastle upon Tyne
+2448,South Asia,Sabzevar
+2449,West Asia,Kartal
+2450,Eastern Asia,Yibin
+2451,Western Europe,Heidelberg
+2452,Northern Europe,Halifax
+2453,Western Europe,Pamiers
+2454,Western Europe,Bagnolet
+2455,Western Europe,Sartrouville
+2456,Eastern Europe,Khmelnytskyi
+2457,South America,Quibdó
+2458,Western Europe,Luxemburgo
+2459,Eastern Asia,Xinxiang
+2460,Central America,Huixquilucan
+2461,Western Europe,Passau
+2462,Canada,Dartmouth
+2463,South Asia,Gulbarga
+2464,East of USA,Concord
+2465,Eastern Asia,Benxi
+2466,US Center ,Tyler
+2467,South Asia,Meerut
+2468,Central Africa,Matadi
+2469,US Center ,Rochester Hills
+2470,South America,Barueri
+2471,South Asia,Karnal
+2472,West Asia,Viransehir
+2473,East of USA,Rockville
+2474,Western Europe,Bruselas
+2475,Eastern Asia,Shanwei
+2476,US Center ,Olathe
+2477,South America,Potosí
+2478,West of USA ,Morgan Hill
+2479,Northern Europe,Eskilstuna
+2480,Canada,Mississauga
+2481,West Africa,Porto-Novo
+2482,Southern Europe,Segovia
+2483,Eastern Asia,Fuji
+2484,Western Europe,Stolberg
+2485,Western Europe,Vernon
+2486,Southern Europe,Marsala
+2487,Western Europe,Le Cannet
+2488,West Africa,Atakpame
+2489,Southeast Asia,Banda Aceh
+2490,Southeast Asia,Pontianak
+2491,Eastern Europe,Constanza
+2492,South America,Osasco
+2493,South America,Puerto Montt
+2494,Western Europe,Lanester
+2495,Western Europe,Lagny-sur-Marne
+2496,Western Europe,Perpignan
+2497,West Asia,Afyon
+2498,West of USA ,Concord
+2499,Western Europe,Unna
+2500,South America,Natal
+2501,South Asia,Bhopal
+2502,Eastern Asia,Jingmen
+2503,South of  USA ,Plantation
+2504,South America,Soledad
+2505,Northern Europe,Hove
+2506,West Asia,Nevsehir
+2507,West Asia,Kozan
+2508,East of USA,Orange
+2509,South America,Yacuiba
+2510,South of  USA ,Ormond Beach
+2511,Western Europe,Heerlen
+2512,South America,São Vicente
+2513,West Asia,Ibb
+2514,West Asia,Sanliurfa
+2515,Western Europe,Namur
+2516,Canada,Richmond
+2517,Eastern Asia,Shihezi
+2518,South America,Cabo Frio
+2519,Central America,Acámbaro
+2520,Northern Europe,Bury
+2521,North Africa,Skikda
+2522,South of  USA ,Palm Coast
+2523,Canada,Toronto
+2524,Oceania,Cessnock
+2525,Northern Europe,Solihull
+2526,Eastern Asia,Zhumadian
+2527,Western Europe,Istres
+2528,Western Europe,Vitry-sur-Seine
+2529,West of USA ,Helena
+2530,West Asia,Silivri
+2531,Western Europe,Worms
+2532,West Asia,K'ut'aisi
+2533,South of  USA ,Lake Charles
+2534,West of USA ,Santa Fe
+2535,Eastern Asia,Chigasaki
+2536,South of  USA ,Lafayette
+2537,Central Asia,Pavlodar
+2538,Central America,Hidalgo
+2539,South of  USA ,Greensboro
+2540,Western Europe,Concarneau
+2541,Eastern Europe,Craiova
+2542,West Africa,Akure
+2543,South Asia,Gaya
+2544,West Asia,Aydin
+2545,West of USA ,Torrance
+2546,South Asia,Muzaffarpur
+2547,South of  USA ,Wilmington
+2548,Oceania,Orange
+2549,Western Europe,Regensburg
+2550,Northern Europe,Helsingborg
+2551,Eastern Europe,Slupsk
+2552,South America,Santo Domingo de los Colorados
+2553,Central Asia,Almaty
+2554,Western Europe,Gradignan
+2555,Eastern Asia,Licheng
+2556,Central Africa,Bata
+2557,Southeast Asia,Valencia
+2558,Southern Europe,Bergamo
+2559,West Africa,Damaturu
+2560,Northern Europe,Gillingham
+2561,Eastern Asia,Donghai
+2562,Western Europe,Ermont
+2563,South America,Camocim
+2564,Central Africa,Malanje
+2565,West Asia,Kuwait City
+2566,South America,Valle de La Pascua
+2567,Eastern Asia,Puyang
+2568,Western Europe,Vlaardingen
+2569,South Asia,Dewas
+2570,US Center ,Quincy
+2571,Northern Europe,Dewsbury
+2572,South America,Ibagué
+2573,Eastern Asia,Chifeng
+2574,Southern Europe,Rimini
+2575,Eastern Europe,Briansk
+2576,West Africa,Kayes
+2577,Eastern Asia,Nishinomiya
+2578,East Africa,Kisumu
+2579,Eastern Asia,Zunyi
+2580,Southern Europe,Grosseto
+2581,Eastern Asia,Nanyang
+2582,Northern Europe,Harrogate
+2583,West of USA ,Fort Collins
+2584,East Africa,Thika
+2585,Western Europe,Blois
+2586,West of USA ,Boise
+2587,Western Europe,Greifswald
+2588,Western Europe,Frontignan
+2589,South America,Cagua
+2590,US Center ,Overland Park
+2591,Eastern Europe,Gy?r
+2592,Southern Europe,Sant Boi de Llobregat
+2593,Western Europe,Rochefort
+2594,Central America,Rosarito
+2595,Eastern Asia,Oyama
+2596,Western Europe,Soissons
+2597,East Africa,Mufulira
+2598,West of USA ,Englewood
+2599,West Africa,Tamale
+2600,South America,Facatativá
+2601,US Center ,Odessa
+2602,Western Europe,Evry
+2603,East of USA,Shelton
+2604,Eastern Europe,Bielsko-Biala
+2605,South America,Catalão
+2606,South America,Lajeado
+2607,Eastern Europe,Luts'k
+2608,Western Europe,Aschaffenburg
+2609,South America,Mérida
+2610,Eastern Asia,Kawasaki
+2611,Western Europe,Villeneuve-la-Garenne
+2612,South Asia,Bandar Abbas
+2613,South Asia,Kozhikode
+2614,South America,Cayenne
+2615,US Center ,Saint Charles
+2616,Southern Europe,Moncalieri
+2617,South America,Aracati
+2618,Oceania,Masterton
+2619,West of USA ,Yuma
+2620,West of USA ,Lehi
+2621,South of  USA ,Thomasville
+2622,Western Europe,Les Ulis
+2623,Northern Europe,Letchworth
+2624,South America,Guacara
+2625,US Center ,Bedford
+2626,East of USA,Norwich
+2627,Eastern Asia,Nagasaki
+2628,Eastern Europe,Kashira
+2629,Central Africa,Bangui
+2630,North Africa,Hurghada
+2631,US Center ,Amarillo
+2632,Central Asia,Mary
+2633,Western Europe,Hilden
+2634,East Africa,Livingstone
+2635,Western Europe,Leiden
+2636,Eastern Europe,Piotrkow Trybunalski
+2637,West Africa,Zinder
+2638,North Africa,Tanta
+2639,Central America,General Escobedo
+2640,Canada,Surrey
+2641,Eastern Asia,Yongchuan
+2642,East of USA,Rome
+2643,South America,Malambo
+2644,Canada,Halifax
+2645,South Asia,Pimpri
+2646,Eastern Europe,Nal'chik
+2647,South America,Ananindeua
+2648,Eastern Asia,Jinjiang
+2649,West of USA ,Scottsdale
+2650,West Africa,Ilorin
+2651,Western Europe,Alfortville
+2652,Central America,Cuajimalpa
+2653,South America,Barbacena
+2654,Eastern Asia,Bijie
+2655,Western Europe,Olivet
+2656,Southeast Asia,Kupang
+2657,South of  USA ,Wilson
+2658,Western Europe,Saint-Priest
+2659,Eastern Asia,Yingcheng
+2660,Western Europe,Maastricht
+2661,Central America,Tulancingo
+2662,Eastern Asia,Guangshui
+2663,Western Europe,Cachan
+2664,South Asia,Semnán
+2665,Western Europe,Poitiers
+2666,North Africa,Safi
+2667,Western Europe,Berck
+2668,Eastern Europe,Orsha
+2669,South America,Rolândia
+2670,Eastern Asia,Wenzhou
+2671,Eastern Europe,Gdansk
+2672,South of  USA ,East Point
+2673,Eastern Asia,Meizhou
+2674,Eastern Europe,Oktyabr'skiy
+2675,Western Europe,Herford
+2676,Caribbean,Puerto Padre
+2677,West of USA ,Covington
+2678,South America,Ituiutaba
+2679,Northern Europe,Ashford
+2680,Eastern Asia,Anshun
+2681,Eastern Europe,Belgrade
+2682,West Asia,Bandirma
+2683,West Asia,Nigde
+2684,South Asia,Amol
+2685,West Asia,Al Hudayda
+2686,Oceania,Maryborough
+2687,Eastern Europe,Lugansk
+2688,South Asia,Kamarhati
+2689,Western Europe,Bourg-en-Bresse
+2690,East of USA,Allentown
+2691,South Asia,Karimnagar
+2692,East of USA,Bowling Green
+2693,Central Africa,Nkongsamba
+2694,Eastern Asia,Baotou
+2695,US Center ,The Colony
+2696,South Asia,Moradabad
+2697,South America,Guaratinguetá
+2698,Eastern Asia,Yangquan
+2699,Western Europe,Uithoorn
+2700,US Center ,Royal Oak
+2701,US Center ,Peoria
+2702,West Africa,Cotonou
+2703,US Center ,New Albany
+2704,Western Europe,Rostock
+2705,Southern Europe,Palencia
+2706,Eastern Asia,Sanming
+2707,Central America,Veracruz
+2708,US Center ,Mishawaka
+2709,South of  USA ,North Charleston
+2710,Eastern Asia,Haikou
+2711,Eastern Asia,Gongzhuling
+2712,South Asia,Jammu
+2713,Southern Europe,Cartagena
+2714,Western Europe,Erftstadt
+2715,Southern Europe,Montecatini Terme
+2716,Western Europe,Saint-Nazaire
+2717,West Asia,Kirsehir
+2718,South of  USA ,Daytona Beach
+2719,Western Europe,Schiffweiler
+2720,East Africa,Nampula
+2721,Western Europe,Sète
+2722,Western Europe,Chartres
+2723,Southern Europe,Granollers
+2724,South America,São Bernardo do Campo
+2725,Western Europe,Delft
+2726,Western Europe,Garches
+2727,South Asia,Etawah
+2728,Eastern Asia,Xiaogan
+2729,Western Europe,Pantin
+2730,West of USA ,Sparks
+2731,Canada,Kitchener
+2732,Central America,Altotonga
+2733,Western Europe,San Galo
+2734,Western Europe,Aalst
+2735,South of  USA ,Johnson City
+2736,Southern Europe,Modena
+2737,East of USA,Buffalo
+2738,Southern Europe,Potenza
+2739,Western Europe,Houilles
+2740,US Center ,Dubuque
+2741,Eastern Asia,Chengjiang
+2742,Eastern Europe,Varna
+2743,Eastern Europe,Oleksandriya
+2744,US Center ,Maple Grove
+2745,US Center ,Ann Arbor
+2746,South America,Itapevi
+2747,Canada,Quebec
+2748,South America,Sobral
+2749,West Asia,Kiziltepe
+2750,Eastern Europe,Sumy
+2751,South America,Iquitos
+2752,Western Europe,Franconville
+2753,West Asia,Baku
+2754,West of USA ,Hesperia
+2755,US Center ,Grand Rapids
+2756,West Asia,Kütahya
+2757,Southeast Asia,Pekalongan
+2758,Eastern Asia,Yiwu
+2759,Eastern Europe,Astracán
+2760,West of USA ,Pomona
+2761,East of USA,Grove City
+2762,South Asia,Dehra Dun
+2763,West Africa,Bauchi
+2764,West of USA ,Marysville
+2765,Western Europe,Annonay
+2766,Eastern Europe,Rivne
+2767,US Center ,Missouri City
+2768,South Asia,Malegaon
+2769,Western Europe,Blanquefort
+2770,Western Europe,Rosny-sous-Bois
+2771,Southern Europe,Majadahonda
+2772,South Asia,Firozabad
+2773,East of USA,Bridgeton
+2774,South America,Mosquera
+2775,Eastern Asia,Jixi
+2776,West Asia,Ashdod
+2777,South Asia,Ganganagar
+2778,South America,Votuporanga
+2779,Eastern Europe,Ruda Slaska
+2780,Southern Africa,Tembisa
+2781,Western Europe,Ratingen
+2782,Western Europe,Vesoul
+2783,US Center ,Coppell
+2784,South America,Acarigua
+2785,South Asia,Panipat
+2786,Eastern Europe,Plock
+2787,South America,Palo Negro
+2788,US Center ,Muskogee
+2789,Southern Africa,Benoni
+2790,Eastern Europe,Pestovo
+2791,Western Europe,Wilhelmshaven
+2792,Southern Europe,Casoria
+2793,Western Europe,Caluire-et-Cuire
+2794,South Asia,Avadi
+2795,Southern Europe,Mijas
+2796,Eastern Asia,Xinghua
+2797,East of USA,Lewiston
+2798,Southeast Asia,Binjai
+2799,Northern Europe,Hemel Hempstead
+2800,Southern Europe,Marbella
+2801,Southern Africa,Centurion
+2802,Western Europe,Veenendaal
+2803,Southern Europe,Como
+2804,Eastern Asia,Macheng
+2805,South America,Igarassu
+2806,Southern Europe,Sagunto
+2807,Eastern Europe,Jersón
+2808,South America,Tinaquillo
+2809,East of USA,Meriden
+2810,US Center ,Texas City
+2811,South Asia,Colombo
+2812,Western Europe,Gagny
+2813,Central Africa,Namibe
+2814,Western Europe,Faches-Thumesnil
+2815,Northern Europe,Esbjerg
+2816,Eastern Asia,Tieling
+2817,Western Europe,Montceau-les-Mines
+2818,Southern Europe,Coslada
+2819,Southern Europe,Modica
+2820,South of  USA ,Bossier City
+2821,Eastern Europe,Oradea
+2822,West Asia,Ardahan
+2823,East Africa,Tete
+2824,Western Europe,Aalen
+2825,Western Europe,Tulle
+2826,East of USA,Marlborough
+2827,Eastern Europe,Uman
+2828,US Center ,Brownsville
+2829,South America,Pindamonhangaba
+2830,Southern Europe,Gallarate
+2831,West of USA ,Thousand Oaks
+2832,Western Europe,Menton
+2833,West of USA ,Pasco
+2834,Western Europe,Forbach
+2835,West of USA ,Everett
+2836,Western Europe,Arnsberg
+2837,West Africa,Cape Coast
+2838,West Asia,Irbid
+2839,Northern Europe,Rhondda
+2840,US Center ,Aberdeen
+2841,South America,Cajazeiras
+2842,Northern Europe,Randers
+2843,Canada,Peterborough
+2844,South Asia,Neyshabur
+2845,South America,Barra do Piraí
+2846,South America,Anápolis
+2847,Western Europe,Schwerin
+2848,South Asia,Warangal
+2849,South America,Maringá
+2850,Southern Europe,Puertollano
+2851,Eastern Asia,Fujisawa
+2852,Southern Europe,Athens
+2853,West Asia,Ad Diwaniyah
+2854,Western Europe,Le Plessis-Robinson
+2855,South America,Mauá
+2856,US Center ,Mesquite
+2857,West Asia,Ordu
+2858,West Asia,Cizre
+2859,Southern Europe,Podgorica
+2860,US Center ,League City
+2861,Eastern Asia,Hohhot
+2862,Southern Europe,Agrigento
+2863,Southern Europe,Cerignola
+2864,Western Europe,Venlo
+2865,South America,Mogi das Cruzes
+2866,Eastern Europe,Gyula
+2867,West Africa,Kindia
+2868,West of USA ,Gresham
+2869,Western Europe,Echirolles
+2870,Northern Europe,Upplands Väsby
+2871,South Asia,Panihati
+2872,West Asia,Adiyaman
+2873,Western Europe,Bayreuth
+2874,Western Europe,Noisy-le-Grand
+2875,South America,Gravatá
+2876,Southern Europe,Feira
+2877,West of USA ,Oxnard
+2878,West of USA ,Redondo Beach
+2879,South America,Guanare
+2880,Western Europe,Hengelo
+2881,South of  USA ,Concord
+2882,Eastern Europe,Nikopol
+2883,South Asia,Darbhanga
+2884,Western Europe,Iserlohn
+2885,Western Europe,Stadtlohn
+2886,North Africa,Port Said
+2887,Central Asia,Ekibastuz
+2888,West of USA ,Pocatello
+2889,South Asia,Varamin
+2890,Western Europe,Sevran
+2891,Eastern Asia,Luohe
+2892,West of USA ,Sunnyvale
+2893,Eastern Asia,Katsushika-ku
+2894,North Africa,Beni Mellal
+2895,South America,Los Patios
+2896,East of USA,Passaic
+2897,Eastern Europe,Chorzow
+2898,West Asia,Tarsus
+2899,Eastern Asia,Noda
+2900,US Center ,Fremont
+2901,Southern Africa,George
+2902,North Africa,Barika
+2903,Eastern Europe,Olomouc
+2904,Western Europe,Schiedam
+2905,South Asia,Bandar-e Anzali
+2906,US Center ,Glenview
+2907,Eastern Europe,Kryvyy Rih
+2908,Southern Europe,Reus
+2909,Northern Europe,Gravesend
+2910,Southern Europe,Melilla
+2911,South of  USA ,Conway
+2912,US Center ,Roseville
+2913,South Asia,Thanjavur
+2914,US Center ,Fargo
+2915,South Asia,Babol
+2916,Central America,San Juan del Río
+2917,South Asia,Fatehpur
+2918,Eastern Europe,Myslowice
+2919,West Asia,Manisa
+2920,South America,Osorno
+2921,South America,Rondonópolis
+2922,South America,Itapecerica da Serra
+2923,Eastern Europe,Pinsk
+2924,South America,Sumaré
+2925,Southern Europe,Caserta
+2926,West Asia,Abha
+2927,Eastern Europe,Uvarovo
+2928,North Africa,Disuq
+2929,Canada,Windsor
+2930,Eastern Asia,Ibaraki
+2931,East Africa,Mtwara
+2932,South Asia,Borazjan
+2933,Canada,Longueuil
+2934,South America,Sinop
+2935,West of USA ,Rancho Cucamonga
+2936,Western Europe,Poissy
+2937,East of USA,Burlington
+2938,South America,Santa Helena
+2939,Eastern Asia,Langfang
+2940,West Asia,Soma
+2941,Southern Europe,Faenza
+2942,South America,Ibirité
+2943,Southern Europe,Vicenza
+2944,South Asia,Mathura
+2945,West of USA ,San Mateo
+2946,Western Europe,Assen
+2947,Southern Europe,Durres
+2948,Central Asia,Urganch
+2949,South Asia,Malayer
+2950,South America,Ipiales
+2951,Eastern Asia,Chenzhou
+2952,South America,Araçatuba
+2953,Northern Europe,Chesterfield
+2954,Central Africa,Kumba
+2955,Canada,Ottawa
+2956,Southern Europe,Liubliana
+2957,US Center ,Urbandale
+2958,US Center ,Saint Cloud
+2959,Western Europe,Bergheim
+2960,East Africa,Moshi
+2961,West Africa,Gombe
+2962,US Center ,Grand Island
+2963,Western Europe,Bonneuil-sur-Marne
+2964,Eastern Europe,Sevastopol
+2965,West Asia,Balikesir
+2966,South Asia,Nagercoil
+2967,South America,Caçador
+2968,Central America,Guanajuato
+2969,South America,Praia Grande
+2970,US Center ,Carol Stream
+2971,US Center ,Pharr
+2972,Eastern Asia,Taixing
+2973,South America,Salta
+2974,US Center ,New Castle
+2975,Oceania,Upper Hutt
+2976,Northern Europe,Solna
+2977,South of  USA ,Hampton
+2978,Eastern Europe,Siedlce
+2979,North Africa,Asiut
+2980,South Asia,Jalna
+2981,Southern Africa,Potchefstroom
+2982,West Asia,Maltepe
+2983,Eastern Europe,Polatsk
+2984,West Asia,Bafra
+2985,Caribbean,Morón
+2986,East of USA,Leominster
+2987,Eastern Europe,Kaspiysk
+2988,US Center ,Woodbury
+2989,Southern Africa,Stellenbosch
+2990,Western Europe,Villiers-sur-Marne
+2991,West Asia,Igdir
+2992,Western Europe,Günzburg
+2993,Eastern Asia,Tongzhou
+2994,West of USA ,Olympia
+2995,South Asia,Kandahar
+2996,Eastern Europe,Mariupol
+2997,North Africa,Guelmim
+2998,Caribbean,Moca
+2999,South America,Francisco Morato
+3000,Western Europe,Zeist
+3001,Southern Europe,Avellino
+3002,Western Europe,La Crau
+3003,Western Europe,Koblenz
+3004,Western Europe,Waiblingen
+3005,Western Europe,Lons-le-Saunier
+3006,South America,La Pintana
+3007,Eastern Asia,Jinhua
+3008,South of  USA ,Gulfport
+3009,West Asia,Inegol
+3010,South of  USA ,Durham
+3011,North Africa,Settat
+3012,Western Europe,Issoire
+3013,North Africa,Agadir
+3014,North Africa,Marsa Matruh
+3015,West Asia,Cankaya
+3016,Eastern Europe,Cherkasy
+3017,Eastern Asia,Chaozhou
+3018,Eastern Europe,Lugoj
+3019,Western Europe,Vence
+3020,North Africa,Mostaganem
+3021,Eastern Asia,Edogawa-ku
+3022,South of  USA ,Pensacola
+3023,Southern Europe,Legnano
+3024,Western Europe,Moulins
+3025,US Center ,Allen
+3026,Central Asia,Qarshi
+3027,West Africa,Sikasso
+3028,Northern Europe,Southport
+3029,West Africa,Sokode
+3030,Western Europe,Creil
+3031,US Center ,Bolingbrook
+3032,South of  USA ,Pine Bluff
+3033,Western Europe,Louviers
+3034,South Asia,Najafabad
+3035,Eastern Asia,Wenling
+3036,South of  USA ,Salem
+3037,Western Europe,Ludwigsburg
+3038,Northern Europe,Bath
+3039,West Africa,Yamoussoukro
+3040,Eastern Asia,Xingtai
+3041,Western Europe,Zwickau
+3042,Eastern Europe,Kalisz
+3043,Western Europe,La Roche-sur-Yon
+3044,Southern Africa,Pietermaritzburg
+3045,Eastern Europe,Arzgir
+3046,US Center ,Saginaw
+3047,Eastern Asia,Linhai
+3048,Central Africa,Kindu
+3049,Western Europe,Limay
+3050,Western Europe,Arnhem
+3051,West Africa,Monrovia
+3052,Western Europe,Barneveld
+3053,Western Europe,Hazebrouck
+3054,Southern Europe,Ragusa
+3055,South America,Rivera
+3056,US Center ,Waterloo
+3057,South of  USA ,Owensboro
+3058,Southern Europe,Cremona
+3059,Eastern Asia,Aoba-ku
+3060,Western Europe,Senlis
+3061,Eastern Asia,Huangshan
+3062,South Asia,Bokaro
+3063,West Africa,Djougou
+3064,Oceania,Goulburn
+3065,Central Africa,Benguela
+3066,Oceania,Echuca
+3067,South Asia,Qazvín
+3068,Southern Europe,Kumanovo
+3069,West of USA ,Lakewood
+3070,Eastern Asia,Suizhou
+3071,East of USA,Hempstead
+3072,Southern Europe,Split
+3073,Eastern Asia,Shaoxing
+3074,South America,Floridablanca
+3075,Northern Europe,Torquay
+3076,South America,San Fernando del Valle de Catamarca
+3077,West Africa,Kara
+3078,Western Europe,Le Petit-Quevilly
+3079,South America,Bento Gonçalves
+3080,South America,Cruzeiro
+3081,Southern Europe,Molfetta
+3082,Eastern Europe,Nitra
+3083,South America,San Cristóbal
+3084,South of  USA ,Coral Springs
+3085,East of USA,Revere
+3086,South America,Seropédica
+3087,Eastern Asia,Jiangyou
+3088,Western Europe,Seraing
+3089,Southern Africa,Mpumalanga
+3090,West of USA ,El Cajon
+3091,Northern Europe,Sandnes
+3092,Western Europe,Carvin
+3093,South America,Paita
+3094,North Africa,Sidi Bel Abbes
+3095,Northern Europe,Dronfield
+3096,Western Europe,Delmenhorst
+3097,Eastern Asia,Quanzhou
+3098,Western Europe,Marl
+3099,Eastern Asia,Ulsan
+3100,South America,Tartagal
+3101,South of  USA ,Bowling Green
+3102,South Asia,Gwalior
+3103,West of USA ,Bullhead City
+3104,South America,Quevedo
+3105,US Center ,Apple Valley
+3106,South America,Garanhuns
+3107,Western Europe,Stralsund
+3108,Eastern Europe,Targu Jiu
+3109,Western Europe,Fresnes
+3110,South Asia,Jamnagar
+3111,Eastern Europe,Tarnow
+3112,US Center ,Cedar Hill
+3113,West Asia,Gebze
+3114,Southern Europe,Carpi
+3115,Eastern Asia,Tanggu
+3116,South America,Chiclayo
+3117,Western Europe,Roeselare
+3118,West of USA ,Layton
+3119,South Asia,Tumkur
+3120,Southern Europe,Pisa
+3121,South of  USA ,Boca Raton
+3122,Western Europe,Allauch
+3123,Central America,La Chorrera
+3124,Oceania,Katoomba
+3125,West of USA ,Commerce City
+3126,West Asia,Al Muharraq
+3127,West Africa,Sapele
+3128,South America,San Salvador de Jujuy
+3129,South America,Várzea Grande
+3130,Western Europe,Kerpen
+3131,East Africa,Musoma
+3132,Eastern Asia,Lianyuan
+3133,Eastern Asia,Kawagoe
+3134,West Africa,Lokossa
+3135,Western Europe,Amersfoort
+3136,South Asia,Phuntsholing
+3137,West Asia,Yanbu al Bahr
+3138,Southern Europe,Rijeka
+3139,East of USA,Warwick
+3140,South America,Patrocínio
+3141,Oceania,Levin
+3142,South of  USA ,North Miami
+3143,Eastern Asia,Bengbu
+3144,South of  USA ,Bristol
+3145,South America,Andradina
+3146,Southern Europe,Imola
+3147,Northern Europe,Bracknell
+3148,Southern Africa,Manzini
+3149,US Center ,Oak Park
+3150,Southern Africa,Umtata
+3151,Canada,Oakville
+3152,South America,Camaragibe
+3153,Eastern Asia,Shangqiu
+3154,Western Europe,Bergen op Zoom
+3155,Eastern Asia,Jieshou
+3156,West of USA ,Murrieta
+3157,Southern Europe,Cártama
+3158,US Center ,Saint Paul
+3159,East Africa,Toamasina
+3160,East of USA,Watertown
+3161,South America,Itapecuru Mirim
+3162,Southern Europe,Falconara Marittima
+3163,US Center ,Independence
+3164,West of USA ,Davis
+3165,South of  USA ,Tamarac
+3166,Eastern Asia,Huadian
+3167,South Asia,Saharanpur
+3168,South America,Ijuí
+3169,North Africa,Kafr ad Dawwar
+3170,Southern Europe,Arrentela
+3171,Western Europe,Agen
+3172,North Africa,Tahta
+3173,Southern Europe,Loures
+3174,Western Europe,Fleury-les-Aubrais
+3175,South America,Catanduva
+3176,West Asia,Tekirdag
+3177,Eastern Asia,Kasugai
+3178,North Africa,Kenitra
+3179,Southern Africa,eMbalenhle
+3180,Western Europe,Montgeron
+3181,North Africa,Girga
+3182,Canada,Abbotsford
+3183,West Asia,Antakya
+3184,South America,Quilmes
+3185,Eastern Asia,Yantai
+3186,South Asia,Sialkot
+3187,Eastern Europe,Horlivka
+3188,West Africa,Makeni
+3189,North Africa,Baraki
+3190,South America,Birigui
+3191,Eastern Europe,Satu Mare
+3192,Southern Europe,Valdemoro
+3193,West Asia,Menemen
+3194,Eastern Asia,Xuanhua
+3195,Northern Europe,Guildford
+3196,Western Europe,Helmond
+3197,Eastern Asia,Ezhou
+3198,South of  USA ,Hot Springs
+3199,Northern Europe,High Wycombe
+3200,Central Asia,Kulob
+3201,Southern Europe,El Escorial
+3202,West of USA ,Lake Elsinore
+3203,West Asia,Aksaray
+3204,Central America,Matehuala
+3205,Western Europe,Villeneuve-sur-Lot
+3206,South of  USA ,Clarksville
+3207,US Center ,Lawton
+3208,Western Europe,Saint-Pol-sur-Mer
+3209,Western Europe,Dax
+3210,Central Africa,Bafoussam
+3211,West of USA ,Dublín
+3212,Caribbean,Bonao
+3213,South America,Cambé
+3214,South America,Cidade Ocidental
+3215,Western Europe,Orsay
+3216,Eastern Europe,Kopeysk
+3217,South America,Corrientes
+3218,South America,San Rafael
+3219,North Africa,Al Manaqil
+3220,South America,Barretos
+3221,East Africa,Maxixe
+3222,West of USA ,Visalia
+3223,Eastern Europe,Chernihiv
+3224,Western Europe,Roermond
+3225,Southern Europe,Osijek
+3226,South of  USA ,Port Saint Lucie
+3227,South Asia,Latur
+3228,South America,Trujillo
+3229,Eastern Asia,Xiangfan
+3230,Western Europe,Cournon-d'Auvergne
+3231,South Asia,Kakinada
+3232,West Africa,Daloa
+3233,US Center ,Dearborn
+3234,South Asia,Kulti
+3235,Southern Europe,Benidorm
+3236,Southeast Asia,Palu
+3237,Western Europe,Cluses
+3238,East Africa,Kigoma
+3239,East of USA,Malden
+3240,South of  USA ,Hoover
+3241,US Center ,Corpus Christi
+3242,South of  USA ,Mount Pleasant
+3243,Western Europe,Mantes-la-Ville
+3244,Southern Europe,Teramo
+3245,South Asia,Shahjahanpur
+3246,Northern Europe,Galway
+3247,Southern Europe,Guidonia Montecelio
+3248,South America,Callao
+3249,South America,Jataí
+3250,Central Asia,Osh
+3251,Western Europe,Willich
+3252,Eastern Asia,Pingdingshan
+3253,South Asia,Jamshedpur
+3254,Central Asia,Sarkand
+3255,South America,Envigado
+3256,South Asia,Saqqez
+3257,Eastern Asia,Shangzhi
+3258,Western Europe,Fontenay-sous-Bois
+3259,South America,Lençóis Paulista
+3260,Eastern Asia,Jincheng
+3261,Northern Europe,Kidderminster
+3262,South America,Talara
+3263,West Asia,Hod HaSharon
+3264,Western Europe,Outreau
+3265,South of  USA ,Tuscaloosa
+3266,South America,San Luis
+3267,South Asia,Barddhaman
+3268,Southern Europe,Gandia
+3269,Eastern Europe,Piatra-Neamt
+3270,Western Europe,Bourgoin-Jallieu
+3271,US Center ,Freeport
+3272,North Africa,Taza
+3273,Eastern Asia,Jiangdu
+3274,Eastern Asia,Zhenjiang
+3275,East Africa,Chalinze
+3276,Central Africa,Uvira
+3277,Western Europe,Sorgues
+3278,South of  USA ,Burlington
+3279,Southern Europe,Sassari
+3280,Western Europe,Detmold
+3281,South of  USA ,Warner Robins
+3282,Eastern Asia,Suining
+3283,South of  USA ,Marietta
+3284,South America,Carapicuíba
+3285,Eastern Europe,Gdynia
+3286,Western Europe,Villeparisis
+3287,Central America,Cuautitlán
+3288,Southern Europe,Santiago de Compostela
+3289,West Asia,Beirut
+3290,West of USA ,Temecula
+3291,South Asia,Behbahan
+3292,Eastern Asia,Sagamihara
+3293,South of  USA ,Margate
+3294,Eastern Asia,Amagasaki
+3295,Western Europe,Le Pré-Saint-Gervais
+3296,Southern Europe,Afragola
+3297,Southeast Asia,Kediri
+3298,Southern Europe,Chiclana de la Frontera
+3299,Eastern Asia,Yicheng
+3300,Eastern Asia,Ichikawa
+3301,South Asia,Coxs B?z?r
+3302,South Asia,Ilam
+3303,Eastern Asia,Yao
+3304,South America,Villavicencio
+3305,South America,Poços de Caldas
+3306,Central America,Cadereyta
+3307,West of USA ,Murray
+3308,West of USA ,Ontario
+3309,Western Europe,Peer
+3310,South America,Farroupilha
+3311,Eastern Europe,Ternópil
+3312,Southern Europe,Odivelas
+3313,Western Europe,Neuwied
+3314,South America,Arapiraca
+3315,Eastern Europe,Rybnik
+3316,Central America,Guamúchil
+3317,Western Europe,Annecy-le-Vieux
+3318,West of USA ,Hillsboro
+3319,West of USA ,Antioch
+3320,Eastern Asia,Tsukuba
+3321,Northern Europe,Stevenage
+3322,South Asia,Gorgan
+3323,Southern Europe,Alessandria
+3324,Western Europe,Bezons
+3325,West Asia,Kilis
+3326,Western Europe,Abbeville
+3327,Eastern Asia,Baoding
+3328,Eastern Asia,Aksu
+3329,South America,Presidente Prudente
+3330,Eastern Europe,Targu Mures
+3331,Eastern Asia,Yanji
+3332,Southeast Asia,Taytay
+3333,Western Europe,Sucy-en-Brie
+3334,South Asia,Bhilwara
+3335,Eastern Europe,Bratsk
+3336,West of USA ,Reno
+3337,Western Europe,Kaiserslautern
+3338,West of USA ,Bellingham
+3339,Eastern Asia,Rizhao
